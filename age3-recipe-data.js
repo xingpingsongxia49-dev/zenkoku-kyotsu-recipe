@@ -84,21 +84,6 @@ var RECIPE_NOTICE = {
       ]
     },
     {
-      month: '2026-12', when: '12月末で終了', tone: 'end',
-      title: '揚げサンド', scope: null,
-      items: [
-        { name: 'エクラドフェ アブラカタブラ', state: '終了', detail: '12月31日まで', recipe: 'eclat-abracadabra' }
-      ]
-    },
-    {
-      month: '2027-01', when: '1月末で終了', tone: 'end',
-      title: '揚げサンド', scope: null,
-      items: [
-        { name: 'ミックスベリーオペラ', state: '終了', detail: '1月31日まで', recipe: 'mixberry-opera' },
-        { name: 'ヤンニョムチキン',     state: '終了', detail: '1月31日まで', recipe: 'yangnyeom-chicken' }
-      ]
-    },
-    {
       month: '2027-02', when: '2月〜 発売', tone: 'start',
       title: '2月の新商品', scope: null,
       items: [
