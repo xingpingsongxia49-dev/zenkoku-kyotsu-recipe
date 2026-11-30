@@ -51,70 +51,59 @@ var RECIPE_META = {
 
 /* ============================================================================
    商品切り替えのお知らせ
-   出どころ：Age.3 ／ ANCHOR「商品切り替えのお知らせ」（店舗共有）
-             2026年8月5日 デザインミーティング決定事項より／作成：松尾
-             共有先：リーダーグループ
-   お知らせに書かれていることだけを写す。書かれていない品目や日付を足さない。
+   出どころ：Age.3 商品データベース（age3-shinshohin-tool）の発売日・終了日。
+   毎月25日ごろに本部（Claude）がデータベースを見て、翌月以降の分を書き足す。
+   各セクションの month（YYYY-MM）で表示を自動で切り替える：
+     アプリは「今月〜2か月先」のセクションだけを表示し、過ぎた月は自動で隠す。
+   データベースに書かれていない品目・日付は足さない。
    ========================================================================== */
 var RECIPE_NOTICE = {
   title: '商品切り替えのお知らせ',
-  source: '2026年8月5日 デザインミーティング決定事項より',
-  author: '松尾',
-  audience: 'リーダーグループ',
-  asOf: '2026年8月5日',
-  draft: 'このお知らせは下書きです。店舗への共有・掲示の前に、必ずご自身と上長の目で確認してください。',
-  change: '内容は2026年8月5日時点の決定事項です。変更が出た場合は改めて共有されます。',
+  source: 'Age.3 商品データベースの発売日・終了日より',
+  author: '本部',
+  audience: '全店舗',
+  asOf: '2026年11月30日',
+  draft: '発売日・終了日は商品データベースの内容です。変更が出た場合は、データベースとこのお知らせを更新します。',
+  change: '毎月25日ごろに翌月分を更新します。過ぎた月の内容は自動で表示されなくなります。',
   sections: [
     {
-      when: '8月末で終了', tone: 'end',
+      month: '2026-11', when: '11月末で終了', tone: 'end',
       title: '揚げサンド', scope: null,
       items: [
-        { name: 'ティラミス',          code: 'F', state: '終了', detail: '8月末で終了・定番化なし', recipe: 'as-l-02' },
-        { name: 'ピーナツバタージャム', code: 'E', state: '終了', detail: '8月末で終了・定番化なし', recipe: 'as-l-01' }
+        { name: '紅蜜芋ブリュレ',     state: '終了', detail: '11月30日まで', recipe: 'as-l-06' },
+        { name: 'すき焼き揚げサンド', state: '終了', detail: '11月30日まで', recipe: 'sukiyaki-sand' }
       ]
     },
     {
-      when: '8月末で終了', tone: 'end',
-      title: '旨辛シリーズ（揚げサンド）', scope: null,
-      items: [
-        { name: '旨辛ナポリタン',   code: 'S-1', state: '終了', detail: 'HOT NAPOLITAN NOODLE', recipe: 'as-l-04' },
-        { name: '旨辛チーズカレー', code: 'S-2', state: '終了', detail: 'HOT CHEESE CURRY',     recipe: 'as-l-05' },
-        { name: '旨辛焼肉',         code: 'S-3', state: '終了', detail: 'HOT BEEF YAKINIKU',    recipe: 'as-l-03' }
-      ]
-    },
-    {
-      when: '9月〜 開始', tone: 'start',
-      title: '秋の新商品', scope: null,
-      items: [
-        { name: '紅蜜芋ブリュレ',   state: '揚げサンド', detail: null, recipe: 'as-l-06' },
-        { name: 'マスカット',       state: '揚げサンド', detail: null, recipe: 'as-l-07' },
-        { name: 'いちじく',         state: '揚げサンド', detail: null, recipe: 'as-l-08' },
-        { name: '北海道あんバター', state: '揚げサンド', detail: 'あんバターのビジュアルを変更。材料も北海道餡に変更。', recipe: 'as-08-hokkaido' }
-      ]
-    },
-    {
-      when: '10月', tone: 'plan',
-      title: 'ハロウィン商戦', scope: null,
-      lines: [
-        'ハロウィン商品を「新商品」の位置づけで打ち出します。',
-        'イチジク・マスカットは継続。'
-      ]
-    },
-    {
-      when: '11月〜 発売', tone: 'start',
-      title: '冬の新商品', scope: null,
-      items: [
-        { name: 'ヤンニョムチキン',   state: '揚げサンド', detail: '白身フライを入れるかは未定。', recipe: 'yangnyeom-chicken' },
-        { name: 'すき焼き揚げサンド', state: '揚げサンド', detail: null, recipe: 'sukiyaki-sand' },
-        { name: '紅蜜芋ブリュレ',     state: '継続',       detail: null, recipe: 'as-l-06' }
-      ]
-    },
-    {
-      when: '12月〜 発売', tone: 'start',
+      month: '2026-12', when: '12月〜 発売', tone: 'start',
       title: '12月の新商品', scope: null,
       items: [
-        { name: 'ミックスベリーオペラ', state: '揚げサンド', detail: null, recipe: 'mixberry-opera' },
-        { name: 'エクラドフェ アブラカタブラ', state: '揚げサンド', detail: '12月1日発売', recipe: 'eclat-abracadabra' }
+        { name: 'エクラドフェ アブラカタブラ', state: '揚げサンド', detail: '12月1日〜12月31日', recipe: 'eclat-abracadabra' },
+        { name: 'ミックスベリーオペラ',       state: '揚げサンド', detail: '12月1日〜1月31日',  recipe: 'mixberry-opera' },
+        { name: 'ヤンニョムチキン',           state: '継続',       detail: '1月31日まで',        recipe: 'yangnyeom-chicken' }
+      ]
+    },
+    {
+      month: '2026-12', when: '12月末で終了', tone: 'end',
+      title: '揚げサンド', scope: null,
+      items: [
+        { name: 'エクラドフェ アブラカタブラ', state: '終了', detail: '12月31日まで', recipe: 'eclat-abracadabra' }
+      ]
+    },
+    {
+      month: '2027-01', when: '1月末で終了', tone: 'end',
+      title: '揚げサンド', scope: null,
+      items: [
+        { name: 'ミックスベリーオペラ', state: '終了', detail: '1月31日まで', recipe: 'mixberry-opera' },
+        { name: 'ヤンニョムチキン',     state: '終了', detail: '1月31日まで', recipe: 'yangnyeom-chicken' }
+      ]
+    },
+    {
+      month: '2027-02', when: '2月〜 発売', tone: 'start',
+      title: '2月の新商品', scope: null,
+      items: [
+        { name: 'チョコマシュマロ', state: '揚げサンド', detail: '2月1日〜3月31日', recipe: 'choco-marshmallow' },
+        { name: 'チョコブリュレ',   state: '揚げサンド', detail: '2月1日〜2月28日', recipe: 'choco-brulee' }
       ]
     }
   ]

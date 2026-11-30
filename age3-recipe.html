@@ -1358,7 +1358,7 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
           '<div class="dmeta">'+meta.join("")+'</div>' +
           (r.status ? '<div class="stband '+esc(r.status.tone)+'"><b>'+esc(r.status.label)+'</b>' +
             '<span>'+esc(r.status.detail||"")+
-            '<br>2026年8月5日のお知らせより。<button class="go" id="tonotice">お知らせを見る</button></span></div>' : '') +
+            '<br>商品切り替えのお知らせより。<button class="go" id="tonotice">お知らせを見る</button></span></div>' : '') +
         '</div>' +
         '<div class="sec"><div class="sech"><span class="no">01</span><span class="jp">材料</span><span class="en">INGREDIENTS</span><span class="rt">'+esc(r.yield||"")+'</span></div>' +
           '<ul class="ing">'+ing+'</ul>' + sub + notes + '</div>' +
@@ -1415,9 +1415,20 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
   /* ---------- 商品切り替えのお知らせ ---------- */
   var NOTICE = (typeof RECIPE_NOTICE !== "undefined") ? RECIPE_NOTICE : null;
 
+  /* 表示する月：今月〜2か月先。過ぎた月は自動で隠す */
+  function ymOf(d){ return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2); }
+  function noticeRange(){
+    var now = new Date(), end = new Date(now.getFullYear(), now.getMonth() + 2, 1);
+    return { from: ymOf(now), to: ymOf(end), m1: now.getMonth() + 1, m3: end.getMonth() + 1 };
+  }
+  function noticeSecs(){
+    var r = noticeRange();
+    return NOTICE.sections.filter(function(s){ return !s.month || (s.month >= r.from && s.month <= r.to); });
+  }
   if(NOTICE){
+    var nr = noticeRange();
     $("#noticebtn").innerHTML = esc(NOTICE.title) +
-      '<small>' + esc(NOTICE.asOf) + '時点の決定事項。終了する品・9月から始まる品をまとめています。</small>';
+      '<small>' + nr.m1 + '月〜' + nr.m3 + '月に始まる品・終わる品をまとめています（' + esc(NOTICE.asOf) + '更新）。</small>';
     $("#noticebtn").addEventListener("click", function(){ location.hash = "#/notice"; });
   }else{
     $("#noticebtn").hidden = true;
@@ -1425,7 +1436,7 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
 
   function noticeHtml(){
     var n = NOTICE;
-    var secs = n.sections.map(function(s){
+    var secs = noticeSecs().map(function(s){
       var body;
       if(s.items){
         body = '<ul class="nitems">' + s.items.map(function(it){
@@ -1464,13 +1475,13 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
           '<div class="den">'+esc(n.source)+'</div>' +
           '<div class="dmeta"><span class="tag">作成：'+esc(n.author)+'</span>' +
             '<span class="tag">共有先：'+esc(n.audience)+'</span>' +
-            '<span class="tag cd">'+esc(n.asOf)+'時点</span></div>' +
+            '<span class="tag cd">'+esc(n.asOf)+'更新</span></div>' +
         '</div>' +
         '<div class="ncaution">'+esc(n.draft)+'</div>' +
-        secs +
+        (secs || '<p class="nmeta">今月以降の切り替え予定はまだありません。</p>') +
         '<p class="nmeta">'+esc(n.change)+'<br>' +
-        'このお知らせは、いただいた「商品切り替えのお知らせ」に書かれている内容だけを写しています。書かれていない品目・日付は足していません。</p>' +
-        '<div class="dfoot">出どころ：Age.3 ／ ANCHOR「商品切り替えのお知らせ」（店舗共有）<br>' +
+        '商品データベースの発売日・終了日をもとにしています。データベースにない品目・日付は足していません。</p>' +
+        '<div class="dfoot">出どころ：Age.3 商品データベース<br>' +
         'CONFIDENTIAL — 社外秘。持ち出し・複製・SNS等への掲載を禁じます。</div>' +
       '</div>';
   }
