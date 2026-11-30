@@ -136,7 +136,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- エクラドフェ アブラカタブラ */
 {
   id: 'eclat-abracadabra', code: null, ver: null, issued: null,
-  insta: "【アブラカタブラ｜Abracadabra】🪄✨\nローズ🌹×いちご🍓×アーモンド×カカオニブ。ひとくちごとに表情が変わる、12月だけの魔法の揚げサンド🤎\nRose, strawberry, almond & cacao nibs✨ December only",
+  insta: "【アブラカタブラ｜Abracadabra】🪄✨\nローズ🌹×いちご🍓×アーモンド×カカオニブ。ひとくちごとに表情が変わる、魔法の揚げサンド🤎\nRose, strawberry, almond & cacao nibs — a magical fried sandwich✨",
   name: 'エクラドフェ アブラカタブラ', en: 'Éclat de Fée Abracadabra',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
   top: true,
