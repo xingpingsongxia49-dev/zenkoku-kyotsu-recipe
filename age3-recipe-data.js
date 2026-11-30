@@ -136,7 +136,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- エクラドフェ アブラカタブラ */
 {
   id: 'eclat-abracadabra', code: null, ver: null, issued: null,
-  insta: "アブラカタブラ――「言葉にしたものが、そのまま形になる」魔法の言葉。妖精が魔法をかけ、揚げたてのパンとふわふわのクリームにきらめきが舞い降りました。12月限定・オンライン限定・冷凍便。2,000円（税込）",
+  insta: "【アブラカタブラ｜Abracadabra】🪄✨\nローズ🌹×いちご🍓×アーモンド×カカオニブ。ひとくちごとに表情が変わる、12月だけの魔法の揚げサンド🤎\nRose, strawberry, almond & cacao nibs✨ December only",
   name: 'エクラドフェ アブラカタブラ', en: 'Éclat de Fée Abracadabra',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
   top: true,
