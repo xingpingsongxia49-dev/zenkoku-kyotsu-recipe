@@ -136,6 +136,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- エクラドフェ アブラカタブラ */
 {
   id: 'eclat-abracadabra', code: null, ver: null, issued: null,
+  insta: "アブラカタブラ――「言葉にしたものが、そのまま形になる」魔法の言葉。妖精が魔法をかけ、揚げたてのパンとふわふわのクリームにきらめきが舞い降りました。12月限定・オンライン限定・冷凍便。2,000円（税込）",
   name: 'エクラドフェ アブラカタブラ', en: 'Éclat de Fée Abracadabra',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
   top: true,
@@ -171,6 +172,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- ミックスベリーオペラ */
 {
   id: 'mixberry-opera', code: null, ver: null, issued: null,
+  insta: "【ミックスベリーオペラ｜MIX BERRY OPERA】\n金粉をあしらった揚げサンドに、チョコホイップとヌテラ🍫ラズベリーとブルーベリーを重ねた期間限定🫐\nGold-dusted fried sandwich, chocolate whip & berries🫐",
   name: 'ミックスベリーオペラ', en: 'Mixed Berry Opera',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
   top: true,
@@ -207,6 +209,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- ヤンニョムチキン */
 {
   id: 'yangnyeom-chicken', code: null, ver: null, issued: null,
+  insta: "【ヤンニョムチキン＆トッポッキ｜Yangnyeom Chicken & Tteokbokki】\n甘辛チキン×もちもちトッポッキ🔥 チーズを重ねた韓国気分の揚げサンド。\nSweet, spicy, and satisfyingly chewy.",
   name: 'ヤンニョムチキン', en: 'Yangnyeom Chicken',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   top: true,
@@ -255,6 +258,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- すき焼き揚げサンド */
 {
   id: 'sukiyaki-sand', code: null, ver: null, issued: null,
+  insta: "【すき焼き｜Japanese Sukiyaki Beef】\n日本の冬の贅沢を、片手で🥢 甘辛い牛肉と香ばしい焼きおにぎりを揚げサンドに。\nA Japanese winter favorite in a fried sandwich.",
   name: 'すき焼き揚げサンド', en: 'Sukiyaki Fried Sandwich',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: true,
   top: true,
@@ -341,6 +345,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-L-01 */
 {
   id: 'as-l-01', code: 'AS-L-01', ver: 'Ver.1.0', issued: '2026.06',
+  insta: "【ピーナッツバタージャム｜PEANUT BUTTER JAM】🥜🍓\nピーナッツバター×ラズベリージャム。\nアメリカ定番PB&JをAge.3流に✨\nRich peanut butter meets raspberry jam🍓\nA limited-time PB&J twist🥜",
   name: 'ピーナッツバタージャム', en: 'Peanut Butter Jam',
   serve: '1個分 / PER PIECE', category: '揚げサンド（期間限定）', limited: true,
   video: 'UwJNGxswAvg',
@@ -378,6 +383,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-L-02 */
 {
   id: 'as-l-02', code: 'AS-L-02', ver: 'Ver.1.0', issued: '2026.06',
+  insta: "【ティラミス｜Tiramisu】\nご褒美ティラミス🍫チーズクリーム🧀×香るコーヒー☕の揚げサンド🤎\nA perfect treat🍫Tiramisu fried sandwich with cheese cream🧀& aromatic coffee☕🤎",
   name: 'ティラミス', en: 'Tiramisu',
   serve: '1個分 / PER PIECE', category: '揚げサンド（期間限定）', limited: true,
   video: 'PoNn-yQt1nE',
@@ -414,6 +420,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-L-03 */
 {
   id: 'as-l-03', code: 'AS-L-03', ver: '1.0', issued: '2026.06',
+  insta: "【旨辛焼肉｜HOT BEEF YAKINIKU】🌶️🔥\n焼肉にハラペーニョと唐辛子。温泉卵を合わせた旨辛揚げサンド。\nSpicy beef with jalapeños, chili & a soft egg. Bold summer flavor🔥",
   name: '旨辛焼肉', en: 'Spicy Japanese BBQ Beef',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   video: 'fHcaqgIRPRA',
@@ -457,6 +464,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-L-04 */
 {
   id: 'as-l-04', code: 'AS-L-04', ver: '1.0', issued: '2026.06',
+  insta: "【旨辛ナポリタン｜HOT NAPOLITAN NOODLE】🍝🌶️\nナポリタンに唐辛子とTABASCO。たまごとチーズでまろやかに🧀\nNapolitan pasta with chili and TABASCO. Egg and cheese mellow the heat🍝",
   name: '旨辛ナポリタン', en: 'Spicy Ketchup Spaghetti',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   video: 'bnu34XCQaRo',
@@ -495,6 +503,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-L-05 */
 {
   id: 'as-l-05', code: 'AS-L-05', ver: '1.0', issued: '2026.06',
+  insta: "【旨辛チーズカレー｜HOT CHEESE CURRY】🌶️🧀\n激辛チーズカレーに唐辛子とチーズ。夏の旨辛揚げサンド🔥\nSpicy cheese curry with chili and melted cheese. A bold summer fried sandwich🔥",
   name: '旨辛チーズカレー', en: 'Spicy Grilled Cheese Curry',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   video: 'PWr7owjii3I',
@@ -533,6 +542,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-L-06 */
 {
   id: 'as-l-06', code: 'AS-L-06', ver: '1.0', issued: '2026.06',
+  insta: "【紅蜜芋ブリュレ｜Purple Sweet Potato Brûlée】 国産紅芋を使用。パリッと香ばしく、とろける紅芋カスタード。 Japanese purple sweet potatoes. Crisp brûlée, silky custard.",
   name: '紅蜜芋ブリュレ', en: 'Purple Sweet Potato Brûlée',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   video: 'J31wyTxW1TU',
@@ -578,6 +588,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-L-07 */
 {
   id: 'as-l-07', code: 'AS-L-07', ver: '1.0', issued: '2026.06',
+  insta: "【シャインマスカット｜Shine Muscat】 旬のシャインマスカットを使用。サクッと香ばしい揚げパンと低糖質生ホイップ。 Seasonal Shine Muscat, crisp fried bread, and low-sugar whipped cream.",
   name: 'シャインマスカット', en: 'Muscat Grape',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   video: 'uwg8lxcTATA',
@@ -613,6 +624,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-L-08 */
 {
   id: 'as-l-08', code: 'AS-L-08', ver: '1.0', issued: '2026.06',
+  insta: "【いちじく｜Fig】 旬のいちじく、ブルーベリー、ラズベリーソース。低糖質生ホイップと楽しむ季節限定。 Seasonal figs,blueberries, raspberry sauce, and low-sugar whipped cream.",
   name: 'いちじく', en: 'Fig',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   video: '4I8EPbL_Kys',
@@ -649,6 +661,7 @@ var RECIPES = [
 /* ------------------------------------------------------------------- 旧版 */
 {
   id: 'ice', code: 'AS-02', ver: '1.0', issued: '2026.05',
+  insta: "【アイスクリームブリュレ｜Ice Cream Brûlée】🍨✨\nベストセラーのブリュレにアイスを添えた、夏だけの特別仕様☀️🤎\nOur best-selling brûlée, now topped with ice cream for summer only🍨✨",
   name: 'アイスクリームブリュレ', en: 'Ice Cream Brûlée',
   serve: 'SWEETS 提供 / SERVE', category: null, limited: false,
   video: 'LRvSJbXvQs0',
@@ -683,6 +696,7 @@ var RECIPES = [
 /* ------------------------------------------- アイス揚げサンド（旧フォーマット） */
 {
   id: 'ice-choco-banana', code: 'AS-06', ver: '1.0', issued: '2026.05',
+  insta: "【アイスチョコバナナ｜Chocolate Banana Ice】\n濃厚チョコアイス×完熟バナナ🍌満足感たっぷりの定番フレーバー。\nRich chocolate ice cream × ripe banana🍌A satisfying classic flavor.",
   name: 'チョコバナナ', en: 'Chocolate Banana Ice Cream',
   serve: 'SWEETS 提供 / SERVE', category: null, series: 'アイス揚げサンド', limited: false,
   video: 'Wj5VU-r3Uys',
@@ -718,6 +732,7 @@ var RECIPES = [
 
 {
   id: 'ice-matcha-anko', code: 'AS-03', ver: '1.0', issued: '2026.05',
+  insta: "【アイス抹茶あんこ｜Matcha Azuki Ice】\n抹茶アイス×なめらかあんこ🍵上品な和スイーツの味わい。\nMatcha ice cream × smooth sweet azuki🍵A refined Japanese dessert flavor.",
   name: '抹茶あんこ', en: 'Matcha Anko Ice Cream',
   serve: 'SWEETS 提供 / SERVE', category: null, series: 'アイス揚げサンド', limited: false,
   video: 'XRr4N72KUng',
@@ -754,6 +769,7 @@ var RECIPES = [
 
 {
   id: 'ice-vanilla-strawberry', code: 'AS-04', ver: '1.1', issued: '2026.05',
+  insta: "【アイスジャムいちご｜Jam Strawberry Ice】\nひんやりアイス×甘酸っぱいいちごジャム🍓爽やかな夏の味わい。\nChilled ice cream × sweet-tangy strawberry jam🍓A refreshing summer flavor.",
   name: 'ジャムいちご', en: 'Strawberry Jam Ice Cream',
   serve: 'SWEETS 提供 / SERVE', category: null, series: 'アイス揚げサンド', limited: false,
   video: 'Er1oZFpMRbw',
@@ -790,6 +806,7 @@ var RECIPES = [
 
 {
   id: 'ice-choco-strawberry', code: 'AS-05', ver: '1.0', issued: '2026.05',
+  insta: "【アイスチョコいちご｜Chocolate Strawberry Ice】\n濃厚チョコアイス×甘酸っぱいいちご🍫王道の夏スイーツ。\nRich chocolate ice cream × sweet-tangy strawberries🍫A classic summer treat.",
   name: 'チョコいちご', en: 'Chocolate Strawberry Ice Cream',
   serve: 'SWEETS 提供 / SERVE', category: null, series: 'アイス揚げサンド', limited: false,
   video: 'GFgLSeysUcc',
@@ -828,6 +845,7 @@ var RECIPES = [
 /* ------------------------------------------------ 追加分（写真は未登録） */
 {
   id: 'ichigo-daifuku', code: null, ver: null, issued: null,
+  insta: "【いちご大福｜Strawberry Daifuku】 フレッシュないちごに、低糖質生ホイップと粒あん、もっちり求肥。見た目も味も日本らしい一品 Fresh strawberrywith low-sugar whipped cream, sweet red bean, and soft mochi. A Japanese-inspired treat in taste and look.",
   name: 'いちご大福', en: 'Strawberry Daifuku',
   serve: null, category: null, limited: false,
   video: 'uYjwgyCQF1Q',
@@ -853,6 +871,7 @@ var RECIPES = [
 
 {
   id: 'melon-parfait', code: null, ver: null, issued: null,
+  insta: "【メロンパフェ｜Melon Parfait】\n香ばしく揚げたパンに、みずみずしいメロン🍈2色のソースでジューシーな味わい🍒\nCrispy fried bread with juicy melon🍈Layered melon flavors in every bite🍃",
   name: 'メロンパフェ', en: 'Melon Parfait',
   serve: null, category: null, limited: false,
   video: '23DwD5fM-_w',
@@ -886,6 +905,7 @@ var RECIPES = [
 
 {
   id: 'choco-brulee', code: null, ver: null, issued: null,
+  insta: "【チョコブリュレ｜Chocolate Brulee】\nパリッと香ばしいブリュレ×なめらかカスタード🥚とろけるチョコホイップ🍫の揚げサンド✨\nCrisp brulee, smooth custard & melting chocolate whip✨",
   name: 'チョコブリュレ', en: 'chocolate Brulee',
   serve: null, category: null, limited: false,
   video: 'ppqnfNudRgQ',
@@ -912,6 +932,7 @@ var RECIPES = [
 
 {
   id: 'choco-marshmallow', code: null, ver: null, issued: null,
+  insta: "【チョコマシュマロ｜Chocolate Marshmallow】\n香ばしく焼いたマシュマロ×濃厚チョコ🍫ふわっと、じゅわっと、とろけるご褒美揚げサンド✨\nToasted marshmallow & rich chocolate, soft and gooey✨",
   name: 'チョコマシュマロ', en: 'chocolate marshmallow',
   serve: null, category: null, limited: false,
   video: 'jo5I4HcVI_w',
@@ -939,6 +960,7 @@ var RECIPES = [
 
 {
   id: 'sakura-matcha', code: null, ver: null, issued: null,
+  insta: "【SAKURA抹茶｜SAKURA MATCHA】\n桜ソースのやさしい甘さ🌸抹茶ホイップとチョコフレークの春限定揚げサンド🍵\nGentle sakura sweetness🌸with matcha whip & chocolate flakes🍵",
   name: 'SAKURA抹茶', en: 'SAKURA MATCHA',
   serve: null, category: null, limited: false,
   video: 'NxQi0Cju238',
@@ -966,6 +988,7 @@ var RECIPES = [
 
 {
   id: 'dubai-choco', code: null, ver: null, issued: null,
+  insta: "【ドバイチョコレート｜DUBAI CHOCOLATE】 ヘーゼルナッツチョコ×ピスタチオ。カダイフの食感と苺ソースのアクセント贅沢チョコ揚げサンド Hazelnut chocolate & pistachio. Crunchy kataifi with strawberry sauceLuxury chocolate fried sandwich",
   name: 'ドバイチョコ', en: 'Dubai chocolate',
   serve: null, category: null, limited: false, stores: ['harajuku','kama'],
   video: 'vv-e8lpZxbc',
@@ -1004,6 +1027,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- 抹茶ブリュレ */
 {
   id: 'matcha-brulee', code: null, ver: null, issued: null,
+  insta: "【浅草限定｜抹茶ブリュレ｜Matcha Brulee】 一番人気のブリュレを抹茶仕立てに。抹茶カスタード×抹茶ホイップのコク、香ばしい表面となめらかな口どけ Our best-selling brulee with matcha. Custard & whipped cream, caramelized finish. Asakusa exclusive✨",
   name: '抹茶ブリュレ', en: 'Matcha Brûlée',
   serve: null, category: null, limited: false, stores: ['asakusa'],
   video: '8emJIw6_b2k',
@@ -1038,6 +1062,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- ローストビーフ */
 {
   id: 'roast-beef', code: null, ver: null, issued: null,
+  insta: "【ローストビーフ｜Roast Beef】\n香ばしく揚げたパンに、しっとりローストビーフを重ね🥩✨中央に濃厚卵黄🥚。特製ソース×ラディッシュソースで旨みキレよく、ポテサラ🥔がまろやか。満足感のある数量限定サンド✨\nTender roast beef 🥩 with rich yolk 🥚, sauces & creamy potato salad 🥔. Crispy, savory. Limited ✨",
   name: 'ローストビーフ', en: 'roast beef',
   serve: null, category: null, limited: false,
   yield: '1個分', kind: 'savory', oldFormat: true,
@@ -1075,6 +1100,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- はみ出るうなたま */
 {
   id: 'unatama', code: null, ver: null, issued: null,
+  insta: "【浅草・飛騨高山限定】はみ出る鰻玉が11月登場🍳 甘辛いタレで焼いた鰻に山椒をふりかけ、中には厚焼き玉子とタレご飯。ぜひご賞味ください。 Stacked Unagi + Egg. Only in Asakusa and Hida Takayama. ✨",
   name: 'はみ出るうなたま', en: 'Unagi & Tamago',
   serve: null, category: null, limited: false, stores: ['asakusa','hida'],
   video: 'cW5_FikGY74',
@@ -1130,6 +1156,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- 天丼 */
 {
   id: 'tendon', code: null, ver: null, issued: null,
+  insta: "【浅草限定｜えび天とろ玉｜Shrimp Tempura & Runny Egg】 甘辛ダレご飯を揚げパンで包み、海老天と半熟卵。天丼の満足感を味わう贅沢サンド Crispy fried bread with sauced rice, shrimp tempura & runny egg. Asakusa exclusive✨",
   name: '天丼', en: 'TENDON',
   serve: null, category: null, limited: false,
   video: 'JRYjwQBDnTM',
@@ -1159,6 +1186,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-01 */
 {
   id: 'as-01', code: 'AS-01', ver: '1.0', issued: '2026.05',
+  insta: "【ホイップ｜Whip Cream】\nオリジナルの低糖質生ホイップクリームを使用、罪悪感なく楽しめる✨ふわっと軽い口どけはクリーム好き必見🤍Age.3自慢のシンプルで上質な美味しさをぜひ😌 Made with our original low-sugar fresh whipped cream. Light, smooth, and melt-in-your-mouth. Enjoy Age.3’s refined taste ✨",
   name: 'ホイップ', en: 'Whipped Cream',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1179,6 +1207,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-02 */
 {
   id: 'as-02', code: 'AS-02', ver: '1.0', issued: '2026.05',
+  insta: "【ジャムいちご｜Jam Strawberry】\nいちごジャムとAge.3特製の低糖質ホイップクリームの相性は抜群🍓やさしい甘さが広がる、何度でも食べたくなる定番の美味しさ🤍可愛らしい色合いで、お子さまにも人気です😊🍓\nStrawberry jam paired with Age.3’s low-sugar whipped cream🍓\nA gently sweet, classic flavor loved by all ages🤍",
   name: 'ジャムいちご', en: 'Strawberry Jam',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1207,6 +1236,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-03 */
 {
   id: 'as-03', code: 'AS-03', ver: '1.0', issued: '2026.05',
+  insta: "【チョコいちご｜Chocolate Strawberry】\nチョコのコクのある甘さと、いちごのほどよい酸味が好相性🍫🍓Age.3特製の低糖質ホイップクリームが重なった、バランスの良い一品🤍写真映えも抜群で人気のフレーバー✨ Rich chocolate sweetness and fresh strawberry tartness meet Age.3’s low-sugar whipped cream.",
   name: 'チョコいちご', en: 'Chocolate Strawberry',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1235,6 +1265,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-04 */
 {
   id: 'as-04', code: 'AS-04', ver: '1.0', issued: '2026.05',
+  insta: "【チョコバナナ｜Chocolate Banana】\nチョコレートの甘さとバナナのやさしい風味に、\nAge.3特製の低糖質ホイップクリームを合わせた王道の組み合わせ🍫🍌\nお子さまから大人まで愛される定番の美味しさです😊🤍\nChocolate and banana paired with Age.3’s low-sugar whipped cream🍫🍌\nA classic flavor loved by all ages🤍",
   name: 'チョコバナナ', en: 'Chocolate Banana',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1263,6 +1294,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-05 */
 {
   id: 'as-05', code: 'AS-05', ver: '1.0', issued: '2026.06',
+  insta: "【生みかん｜Mandarin】\nホイップがみかんの爽やかな酸味を引き立て、後味すっきり🍊🤍\n甘さ控えめで、食べ歩きにもおすすめです🚶‍♀️🍊\nWhipped cream highlights mandarin’s fresh tang🍊\nLight, subtly sweet, perfect to-go🤍",
   name: '生みかん', en: 'Mandarin Orange',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1291,6 +1323,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-06 */
 {
   id: 'as-06', code: 'AS-06', ver: '1.0', issued: '2026.05',
+  insta: "【ブルーベリー｜Blueberry】\nジューシーなブルーベリーの甘酸っぱさが広がる、デザート感たっぷりの一品🫐✨ホイップクリームと重なり、フルーティーで華やかな味わいを楽しめます🤍🍰 The juicy sweet-tart flavor of blueberries pairs with whipped cream for a fruity, elegant dessert-like taste🫐✨",
   name: 'ブルーベリー', en: 'Blueberry',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1319,6 +1352,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-07 */
 {
   id: 'as-07', code: 'AS-07', ver: '1.0', issued: '2026.05',
+  insta: "【マンゴー｜Mango】\nとろける甘さと濃厚なコクが広がる南国気分の揚げサンド🥭✨完熟マンゴーの果肉とマンゴーソースを贅沢に使い、ふんわりホイップと合わせました🤍 A tropical fried sandwich made with juicy ripe mango and smooth sauce, paired with light whipped cream. Enjoy the rich sweetness🥭✨",
   name: 'マンゴー', en: 'Mango',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1347,6 +1381,7 @@ var RECIPES = [
 /* ------------------------------------------------------------------ AS-08 */
 {
   id: 'as-08-hokkaido', code: 'AS-08', ver: '2.0', issued: '2026.08',
+  insta: "【北海道あんバター｜Hokkaido Anko & Butter】🫘🧈\n北海道産小豆100％のあんこ×バター。甘さと塩味が絶妙✨\nAnko (sweet red bean paste) made with 100% Hokkaido azuki & rich butter✨",
   name: '北海道あんバター', en: 'Hokkaido Anko & Butter',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1383,6 +1418,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-09 */
 {
   id: 'as-09', code: 'AS-09', ver: '1.0', issued: '2026.05',
+  insta: "【キャラメルビスケット｜Caramel Biscuit】\n軽やかな低糖質クリームにサクサクのキャラメルビスケット🍪濃厚なキャラメルソースで香ばしく甘いデザート揚げサンド🤍 Light low-sugar cream layered with crunchy caramel biscuit and rich caramel sauce. Sweet & toasty.",
   name: 'キャラメルビスケット', en: 'Caramel Biscuit',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1415,6 +1451,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-10 */
 {
   id: 'as-10', code: 'AS-10', ver: '1.1', issued: '2026.08',
+  insta: "【モンブラン｜Mont Blanc】\n濃厚なマロンクリームと軽やかなホイップが重なり、栗本来のやさしい甘さとコクを楽しめる贅沢な揚げサンド🌰✨重たすぎず、満足感のある大人のご褒美スイーツです😌🍰 A rich chestnut cream paired with light whipped cream. Elegant, satisfying, yet pleasantly light.",
   name: 'モンブラン', en: 'Chestnut Cream',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1443,6 +1480,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-11 */
 {
   id: 'as-11', code: 'AS-11', ver: '1.0', issued: '2026.06',
+  insta: "【クレームブリュレ｜Creme Brulee】\n世界全店舗で人気No.1✨🌍パリッと香ばしいカラメルの中から、とろけるカスタードが広がる極上の一品🍮✨濃厚な甘さとバニラの香りに心まで満たされるひととき🤍😌 Our No.1 item worldwide. Crack the caramel top to reveal silky custard with rich sweetness and vanilla aroma.",
   name: 'クレームブリュレ', en: 'Crème Brûlée',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1471,6 +1509,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-12 */
 {
   id: 'as-12', code: 'AS-12', ver: '1.0', issued: '2026.06',
+  insta: "【大学芋｜Candied Sweet Potatoes】\n日本生まれの伝統菓子・大学芋🍠\n蜜をまとったさつまいもに、芋クリームとホイップを重ねました。\nやさしい甘さを楽しめる和スイーツ揚げサンドです🤍\nDaigaku-imo, a traditional Japanese sweet🍠\nGlazed sweet potatoes with sweet potato cream and whipped cream🤍",
   name: '大学芋', en: 'Candied Sweet Potato',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1499,6 +1538,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-13 */
 {
   id: 'as-13', code: 'AS-13', ver: '1.0', issued: '2026.06',
+  insta: "【黒蜜きなこ｜Kuromitsu Kinako】\n黒砂糖から作る黒蜜と、焙煎大豆のきなこを使った日本ならではの和スイーツ🍯🇯🇵コク深い甘さと香ばしさを、なめらかなホイップと合わせた上品な揚げサンド🤍😌 Kuromitsu and kinako, classic Japanese flavors, are paired with smooth whipped cream for a refined dessert sandwich.",
   name: '黒蜜きなこ', en: 'Kuromitsu Kinako',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1527,6 +1567,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-14 */
 {
   id: 'as-14', code: 'AS-14', ver: '1.0', issued: '2026.06',
+  insta: "【黒蜜たっぷりきなこ｜Kuromitsu Extra Kinako】\n黒蜜×きなこを“きなこ増し”で贅沢に✨香ばしいきなこと黒蜜のコクが、なめらかホイップと好相性🤍きなこ好きのための和スイーツ揚げサンド🇯🇵 Extra kinako with rich kuromitsu and smooth whipped cream. For kinako lovers.",
   name: '黒蜜たっぷりきな粉', en: 'Kuromitsu Extra Kinako',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1558,6 +1599,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-15 */
 {
   id: 'as-15', code: 'AS-15', ver: '1.0', issued: '2026.06',
+  insta: "【チョコベリーナッツ｜Chocolate Berry Nuts】\n金粉をあしらった高級感のある揚げサンド✨ ラズベリーのほどよい酸味がチョコの味わいを引き立てます🍫🍓ヘーゼルナッツチョコのやさしい甘さで、お子さまにも人気😊🤍\nLuxurious fried sandwich with chocolate and raspberries🍫🍓 Mildly sweet and enjoyed by all ages🤍",
   name: 'チョコベリーナッツ', en: 'Chocolate Cream Berry Nuts',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1594,6 +1636,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-16 */
 {
   id: 'as-16', code: 'AS-16', ver: '1.0', issued: '2026.06',
+  insta: "【チョコクリームいちご｜Chocolate Cream Strawberry】\n濃厚なチョコレートホイップと、みずみずしいいちごを合わせた王道の揚げサンドです🍫🍓\nA classic fried sandwich with rich chocolate whipped cream and juicy strawberries, perfectly balanced in every bite.",
   name: 'チョコクリームいちご', en: 'Chocolate Cream Strawberry',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1622,6 +1665,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-17 */
 {
   id: 'as-17', code: 'AS-17', ver: '1.0', issued: '2026.06',
+  insta: "【チョコレートクリームバナナ｜Chocolate Cream Banana】\nコクのあるチョコレートホイップが、バナナの自然な甘さを引き立てる王道の揚げサンドです🍫🍌\nA classic fried sandwich where rich chocolate whipped cream enhances the natural sweetness of banana.",
   name: 'チョコクリームバナナ', en: 'Chocolate Cream Banana',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1650,6 +1694,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-18 */
 {
   id: 'as-18', code: 'AS-18', ver: '1.0', issued: '2026.06',
+  insta: "【生チョコ｜Ganache】\nココアパウダーのほろ苦さに、なめらかなチョコレートホイップと口どけの良い生チョコを重ねた、チョコレート尽くしの揚げサンドです🍫✨\nA rich yet balanced fried sandwich layered with cocoa powder, smooth chocolate whipped cream, and melt-in-your-mouth ganache.",
   name: '生チョコチョコ', en: 'Ganache',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1678,6 +1723,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-19 */
 {
   id: 'as-19', code: 'AS-19', ver: '1.0', issued: '2026.06',
+  insta: "【生チョコ抹茶｜Ganache Matcha】\n香り高い抹茶クリームに生チョコを合わせ、ほどよい苦味とやさしい甘みを楽しめる大人向けの揚げサンドです🍵✨\nA refined fried sandwich featuring rich matcha cream and fresh chocolate, balanced with gentle sweetness and subtle bitterness.",
   name: '生チョコ抹茶', en: 'Ganache Matcha',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1706,6 +1752,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-20 */
 {
   id: 'as-20', code: 'AS-20', ver: '1.0', issued: '2026.06',
+  insta: "【はちみつレアチーズ｜Honey Rare Cheese】\n3種のチーズを使ったなめらかなレアチーズクリームに、やさしい甘さのはちみつを合わせた上品な揚げサンドです🧀🍯\nA light and refined fried sandwich combining smooth rare cheesecake cream made from three cheeses with gently sweet honey.",
   name: 'はちみつレアチーズ', en: 'Honey Cheesecake Cream',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1730,6 +1777,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-21 */
 {
   id: 'as-21', code: 'AS-21', ver: '1.0', issued: '2026.06',
+  insta: "【ベリーピスタチオ｜Berry Pistachio】\n自家製ピスタチオクリームにローストピスタチオを合わせ、フランボワーズの酸味がアクセントになる満足感のある揚げサンドです💚✨\nA satisfying fried sandwich with house-made pistachio cream and roasted pistachios, balanced by a hint of raspberry tartness.",
   name: 'ベリーピスタチオ', en: 'Berry Pistachio',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1758,6 +1806,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-35 */
 {
   id: 'as-35', code: 'AS-35', ver: '1.0', issued: '2026.06',
+  insta: "【シナモンアップルパイ｜Cinnamon Apple Pie】\nシロップ煮りんごとカスタードクリームにキャラメリゼの香ばしさとシナモンの香りを重ねた、アップルパイ仕立ての揚げサンドです🍎✨\nA fragrant apple pie–style fried sandwich with syrupy apples, custard cream, caramelized sugar, and a warm hint of cinnamon.",
   name: 'シナモンアップルパイ', en: 'Cinnamon Apple Pie',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1795,6 +1844,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-36 */
 {
   id: 'as-36', code: 'AS-36', ver: '1.0', issued: '2026.06',
+  insta: "【バナナブリュレ｜Banana Brûlée】\nカスタードとブリュレバナナ🍌香ばしさと甘み、キャラメルが包む✨\nCustard & caramelized banana 🍌sweet & roasted, finished with caramel✨",
   name: 'バナナブリュレ', en: 'Banana Brûlée',
   serve: 'SWEETS 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-sweets',
@@ -1831,6 +1881,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-22 */
 {
   id: 'as-22', code: 'AS-22', ver: '1.1', issued: '2026.08',
+  insta: "【月見照り焼き｜Tsukimi Teriyaki】\n香ばしく揚げたパンに、ジューシーなパティと甘辛い照り焼きソース。\nコクのあるマヨネーズと半熟卵が重なる、月見仕立ての惣菜系揚げサンドです。😌🌕️\nCrispy fried bread with a juicy patty, teriyaki sauce, rich mayo, and a soft-cooked egg.",
   name: '月見照り焼き', en: 'Teriyaki Burger + Egg',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -1864,6 +1915,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-23 */
 {
   id: 'as-23', code: 'AS-23', ver: '1.0', issued: '2026.06',
+  insta: "【たっぷりポテトサラダ｜Potato Salad】\nマヨネーズベースでコクのあるポテトサラダは、なめらかで口当たりの良い仕上がり🥔ホクホクとしたじゃがいもの旨みが広がり、揚げたパンとの相性も抜群です🤍\nOur mayonnaise-based potato salad is smooth and creamy.\nA hearty savory fried sandwich🥪",
   name: 'ポテトサラダ', en: 'Potato Salad',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -1892,6 +1944,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-24 */
 {
   id: 'as-24', code: 'AS-24', ver: '1.0', issued: '2026.06',
+  insta: "【たっぷりたまごサラダ｜Egg Salad】\nなめらかでコクのあるたまごサラダを、たっぷりとサンド🥚卵のやさしい旨みとマヨネーズのまろやかさが広がり、香ばしく揚げたパンとの相性も抜群です🤍\nOur egg salad is smooth, rich, and generously filled.\nA popular savory fried sandwich loved by all ages🥪",
   name: 'タマゴサラダ', en: 'Egg Salad',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -1916,6 +1969,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-25 */
 {
   id: 'as-25', code: 'AS-25', ver: '1.0', issued: '2026.06',
+  insta: "【ツナマヨネーズ｜Tuna Mayonnaise】\nパンの底までたっぷり詰めた、コク深いツナマヨネーズ🐟まろやかな味わいに、粗挽きブラックペッパーのキレが重なります🖤シャキッとしたレタスが後味を引き締め、軽やかな仕上がりに🥬🤍\nRich tuna mayonnaise generously filled. A well-balanced savory fried sandwich🥪",
   name: 'ツナマヨネーズ', en: 'Tuna Mayonnaise',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -1945,6 +1999,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-26 */
 {
   id: 'as-26', code: 'AS-26', ver: '1.0', issued: '2026.06',
+  insta: "【焼きチーズクリームシチュー｜Grilled Cheesy Cream Stew】\n香ばしく揚げたパンに、コクのあるクリームシチューを詰め込み🥣\nとろけるチーズを炙って仕上げました🧀\n満足感のある惣菜系揚げサンドです🥪\nCrispy fried bread filled with creamy stew🥣\nFinished with grilled melted cheese🧀",
   name: '焼きチーズクリームシチュー', en: 'Grilled Cheesy Cream Stew',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -1977,6 +2032,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-27 */
 {
   id: 'as-27', code: 'AS-27', ver: '1.0', issued: '2026.06',
+  insta: "【焼きキーマカレー｜Grilled Keema Curry】\nスパイス香るキーマカレーを、香ばしく揚げたパンにたっぷり詰め込み🍛\n仕上げにチーズを炙り、コクをプラスしました🧀\nスタッフ人気No.1の惣菜系揚げサンドです🤍\nFragrant keema curry in crispy fried bread.\nOur staff’s No.1 savory sandwich🥪",
   name: '焼きキーマカレー', en: 'Grilled Keema Curry',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -2008,6 +2064,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-28 */
 {
   id: 'as-28', code: 'AS-28', ver: '1.1', issued: '2026.08',
+  insta: "【激辛！焼きキーマカレー｜Hot! Grilled Keema Curry】\n焼きキーマカレーをベースに、チリパウダーを振りかけた激辛仕様🔥🌶️\n後からくる鋭い辛さがクセになる、辛党向けの惣菜系揚げサンドです🔥\nExtra-spicy grilled keema curry topped with chili powder🔥🌶️\nA bold savory fried sandwich for spice lovers🔥",
   name: '激辛！焼きキーマカレー', en: 'Hot! Grilled Keema Curry',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -2044,6 +2101,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-29 */
 {
   id: 'as-29', code: 'AS-29', ver: '1.1', issued: '2026.08',
+  insta: "【とろタマナポリタン｜Egg + Napolitan】\nケチャップのコクが広がるナポリタンに、とろりとしたたまごを合わせた定番の組み合わせ🍝🥚\n仕上げにチーズを加え、まろやかさと旨みをプラスしました🧀\n懐かしい味わいの惣菜系揚げサンドです🥪\nKetchup-rich Napolitan pasta paired with soft egg🍝🥚\nFinished with cheese for extra creaminess🧀",
   name: 'とろたまナポリタン', en: 'Ketchup Spaghetti + Egg',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -2072,6 +2130,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-30 */
 {
   id: 'as-30', code: 'AS-30', ver: '1.1', issued: '2026.08',
+  insta: "【とろたまナポリタン追いチーズ｜Egg + Napolitan Extra Cheese】\nナポリタン×とろたまに、削りたてチーズをたっぷり“追いチーズ”🍝🥚🧀チーズのコクと旨みに包まれる、贅沢な惣菜系揚げサンドです🤍\nNapolitan pasta + soft egg topped with extra shaved cheese🍝🥚🧀Rich savory fried sandwich🤍",
   name: 'とろたまナポリタン 追いチーズ', en: 'Ketchup Spaghetti + Egg, Extra Cheese',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -2100,6 +2159,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-31 */
 {
   id: 'as-31', code: 'AS-31', ver: '1.1', issued: '2026.08',
+  insta: "【とろタマ焼きそば｜Egg + Fried Noodles】\n中濃ソースのコクと甘みが広がる焼きそばに、とろりとしたたまごを合わせました🍜🥚どこか懐かしく、食べ応えのある惣菜系揚げサンドです🥪\nYakisoba noodles in a rich, mildly sweet sauce paired with soft egg 🍜🥚A hearty and nostalgic savory fried sandwich🥪",
   name: 'とろタマ焼きそば', en: 'Yakisoba Noodles + Egg',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -2130,6 +2190,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-32 */
 {
   id: 'as-32', code: 'AS-32', ver: '1.0', issued: '2026.06',
+  insta: "【旨だれ牛カルビ焼肉｜Beef Short Rib Yakiniku with Special Barbecue Sauce】\n濃厚な旨だれを絡めたジューシーな牛カルビに、底に忍ばせたポテトサラダを合わせました🍖🥔さらに温泉卵を重ねた、ボリューム満点の惣菜系揚げサンドです🥚\nJuicy beef short ribs in rich sauce paired with potato salad🍖🥔Finished with a soft onsen-style egg🥚",
   name: '旨だれ牛カルビ焼肉', en: 'Japanese BBQ Beef + Egg',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -2160,6 +2221,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-33 */
 {
   id: 'as-33', code: 'AS-33', ver: '1.0', issued: '2026.06',
+  insta: "【チキン南蛮｜Chicken Nanban】\nサクッと揚げたジューシーなチキンに、甘酢の酸味とコクのあるタルタルソースをたっぷり🍗中にはなめらかなたまごサラダを忍ばせました🥚\nCrispy fried chicken with tangy sweet vinegar and rich tartar sauce 🍗Smooth egg salad inside adds gentle richness🥚",
   name: 'チキン南蛮', en: 'Sweet & Sour Chicken with Tartar',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -2197,6 +2259,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- AS-34 */
 {
   id: 'as-34', code: 'AS-34', ver: '1.1', issued: '2026.08',
+  insta: "【炙りチーズサーモン｜Grilled Cheese + Smoked Salmon】\n揚げパンにポテトサラダ、スモークサーモンとアボカドを重ね、仕上げにチーズを炙りました🥔🐟🥑🧀旨みとコクが調和する惣菜系揚げサンドです🥪\nFried bread layered with potato salad, smoked salmon, and avocado, finished with grilled cheese.",
   name: '炙りチーズスモークサーモン', en: 'Grilled Cheese + Smoked Salmon',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'regular-savory',
@@ -2237,6 +2300,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- 飛騨牛ステーキ（飛騨高山店限定） */
 {
   id: 'hida-gyu-steak', code: null, ver: null, issued: null,
+  insta: "【飛騨牛ステーキ｜Hidagyu Steak】 【飛騨高山店限定】飛騨牛100g✨とろける霜降りと脂の甘み、極上の一口をどうぞ [Hida Takayama Exclusive] 100g Hida beef✨Melting marbling, sweet fat & an exquisite bite.",
   name: '飛騨牛ステーキ', en: 'Hida Beef Steak',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   group: 'season', stores: ['hida'], video: 'p9ylrlgzf7I',
