@@ -136,6 +136,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- エクラドフェ アブラカタブラ */
 {
   id: 'eclat-abracadabra', code: null, ver: null, issued: null,
+  instaDate: '12/1（火）',
   insta: "【アブラカタブラ｜Abracadabra】🪄✨\nローズ🌹×いちご🍓×アーモンド×カカオニブ。ひとくちごとに表情が変わる、魔法の揚げサンド🤎\nRose, strawberry, almond & cacao nibs — a magical fried sandwich✨",
   name: 'エクラドフェ アブラカタブラ', en: 'Éclat de Fée Abracadabra',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
@@ -172,6 +173,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- ミックスベリーオペラ */
 {
   id: 'mixberry-opera', code: null, ver: null, issued: null,
+  instaDate: '12/2（水）',
   insta: "【ミックスベリーオペラ｜MIX BERRY OPERA】\n金粉をあしらった揚げサンドに、チョコホイップとヌテラ🍫ラズベリーとブルーベリーを重ねた期間限定🫐\nGold-dusted fried sandwich, chocolate whip & berries🫐",
   name: 'ミックスベリーオペラ', en: 'Mixed Berry Opera',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
