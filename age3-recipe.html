@@ -601,10 +601,11 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
 
   var CHECK = 175033997; /* 全店舗（本部）PIN */
   var STORE_PIN_HASH = {
-    ginza: 2083305497, harajuku: 2032972640, asakusa: 2049750259, kama: 2133638354, hida: 1486455010
+    ginza: 2083305497, harajuku: 2032972640, asakusa: 2049750259, kama: 2133638354, hida: 1486455010,
+    narita: 1469677391, niseko: 1452899772
   };
-  var STORE_NAMES = { ginza:"銀座店", harajuku:"原宿店", asakusa:"浅草店", kama:"嘉麻店", hida:"飛騨高山店" };
-  var STORE_ORDER = ["ginza","harajuku","asakusa","kama","hida"];
+  var STORE_NAMES = { ginza:"銀座店", harajuku:"原宿店", asakusa:"浅草店", kama:"嘉麻店", hida:"飛騨高山店", narita:"成田山店", niseko:"ニセコ店" };
+  var STORE_ORDER = ["ginza","harajuku","asakusa","kama","hida","narita","niseko"];
   var THIRTY_DAYS = 30*24*60*60*1000;
 
   var home = document.getElementById("storehome");
@@ -766,7 +767,17 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
   /* 銀座・嘉麻は例外：この2店舗のPINだけは全店舗のレシピを閲覧できる */
   var NO_FILTER = { ALL:true, kama:true, ginza:true };
   var VIEW_STORE = (CUR_STORE && !NO_FILTER[CUR_STORE]) ? CUR_STORE : null;
-  if(VIEW_STORE){
+  /* 決まった商品だけを出す店舗（ここに書いた商品だけを表示。新商品・限定品は自動では出ない） */
+  var REG36 = []; for(var ri=1; ri<=36; ri++){ REG36.push(ri===8 ? "as-08-hokkaido" : "as-" + ("0"+ri).slice(-2)); }
+  var STORE_ONLY = {
+    narita: REG36,  /* 成田山店：レギュラー36品だけ */
+    niseko: ["as-01","as-02","as-03","as-11","as-18","as-19","as-24","as-32","as-33","as-34"]  /* ニセコ店：10品だけ */
+  };
+  if(VIEW_STORE && STORE_ONLY[VIEW_STORE]){
+    var only = STORE_ONLY[VIEW_STORE];
+    RECIPES = RECIPES.filter(function(r){ return only.indexOf(r.id) >= 0; })
+      .sort(function(a, b){ return only.indexOf(a.id) - only.indexOf(b.id); });
+  }else if(VIEW_STORE){
     RECIPES = RECIPES.filter(function(r){ return !r.stores || !r.stores.length || r.stores.indexOf(VIEW_STORE) >= 0; });
   }
   (function(){
@@ -1181,7 +1192,7 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
     return h;
   }
 
-  var STORE_LABEL = { ginza:'銀座', asakusa:'浅草', harajuku:'原宿', kama:'嘉麻', hida:'飛騨高山', vietnam:'ベトナム' };
+  var STORE_LABEL = { ginza:'銀座', asakusa:'浅草', harajuku:'原宿', kama:'嘉麻', hida:'飛騨高山', vietnam:'ベトナム', narita:'成田山', niseko:'ニセコ' };
   function storeBadgeText(r){
     if(!r.stores || !r.stores.length) return "";
     return r.stores.map(function(s){ return STORE_LABEL[s] || s; }).join("・") + "限定";
