@@ -110,6 +110,7 @@ var RECIPES = [
 /* ---------------------------------------------------------------- 黄金の黒ごま団子（成田山店限定） */
 {
   id: 'kuro-goma-dango', code: null, ver: null, issued: null,
+  instaDate: 'オープン日', instaScope: '成田山店',
   name: '黄金の黒ごま団子', en: 'Golden Black Sesame Dango',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
   stores: ['narita'],
@@ -194,6 +195,7 @@ var RECIPES = [
 {
   id: 'mixberry-opera', code: null, ver: null, issued: null,
   instaDate: '12/2（水）',
+  instaHideStores: ['narita'],
   insta: "【ミックスベリーオペラ｜MIX BERRY OPERA】\n金粉をあしらった揚げサンドに、チョコホイップとヌテラ🍫ラズベリーとブルーベリーを重ねた期間限定🫐\nGold-dusted fried sandwich, chocolate whip & berries🫐",
   name: 'ミックスベリーオペラ', en: 'Mixed Berry Opera',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,

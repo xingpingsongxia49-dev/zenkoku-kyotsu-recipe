@@ -1181,6 +1181,13 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
   }
   RECIPES.forEach(function(r){ r._hay = haystack(r); });
 
+  /* インスタ投稿日の表示。instaHideStores に入っている店舗では出さない */
+  function igInfo(r){
+    if(!r.instaDate) return null;
+    if(r.instaHideStores && r.instaHideStores.indexOf(CUR_STORE) >= 0) return null;
+    return { date: r.instaDate, scope: r.instaScope || '全店' };
+  }
+
   function tags(r){
     var h = "";
     if(r.status)          h += '<span class="tag st-'+esc(r.status.tone)+'">'+esc(r.status.label)+'</span>';
@@ -1224,7 +1231,7 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
           '<span class="nm">'+esc(r.name)+'</span>' +
           '<span class="en">'+esc(r.en)+'</span>' +
           '<span class="mt">'+tags(r)+'</span>' +
-          (r.instaDate ? '<span class="igday"><span class="l">📷 インスタ投稿日（全店）</span><span class="d">'+esc(r.instaDate)+'</span></span>' : '') +
+          (igInfo(r) ? '<span class="igday"><span class="l">📷 インスタ投稿日（'+esc(igInfo(r).scope)+'）</span><span class="d">'+esc(igInfo(r).date)+'</span></span>' : '') +
         '</span></button>';
     }).join("");
     $("#empty").hidden = list.length > 0;
@@ -1347,7 +1354,7 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
       : '<div class="dhero"><img src="'+phUrl(esc(r.id),'hero')+'" alt="'+esc(r.name)+'" onerror="A3nohero(this)"></div>';
 
     var ig = r.insta ? '<div class="sec"><div class="sech"><span class="jp">インスタ投稿文</span><span class="en">INSTAGRAM</span></div>' +
-        (r.instaDate ? '<div class="igday igdayd"><span class="l">📷 インスタ投稿日（全店）</span><span class="d">'+esc(r.instaDate)+'</span></div>' : '') +
+        (igInfo(r) ? '<div class="igday igdayd"><span class="l">📷 インスタ投稿日（'+esc(igInfo(r).scope)+'）</span><span class="d">'+esc(igInfo(r).date)+'</span></div>' : '') +
         '<div class="igpost">'+esc(r.insta)+'</div>' +
         '<button class="btn igcopy" id="igcopy">投稿文をコピー</button>' +
         '<p class="cap">商品データベースの「投稿文」と同じ内容です。</p></div>' : '';
