@@ -107,6 +107,50 @@ var RECIPES = [
 
 /* 運用ルール：新しく追加した商品は top: true を付け、必ずこの位置（RECIPES の先頭）に入れる。→ 全店舗の一覧で左上に出る。 */
 
+/* ---------------------------------------------------------------- 黄金の黒ごま団子（成田山店限定） */
+{
+  id: 'kuro-goma-dango', code: null, ver: null, issued: null,
+  name: '黄金の黒ごま団子', en: 'Golden Black Sesame Dango',
+  serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
+  stores: ['narita'],
+  top: true,
+  yield: '1個分', kind: 'sweets',
+  ing: [
+    ['揚げパン', 'Fried bread', '1/2', '個'],
+    ['黒ごまクリーム', 'Black sesame cream', '80', 'g'],
+    ['あんこ', 'Sweet red bean paste', '40', 'g'],
+    ['みたらし串団子（解凍済み）', 'Mitarashi dango skewer (thawed)', '1', '本'],
+    ['黒蜜', 'Kuromitsu (brown sugar syrup)', '15', 'g'],
+    ['金箔スプレー', 'Gold leaf spray', null, null]
+  ],
+  sub: {
+    title: '黒ごまクリーム（仕込み）',
+    ing: [
+      ['ホイップクリーム', 'Whipped cream', '1', 'L'],
+      ['ラカント', 'Lakanto (sweetener)', '125', 'g'],
+      ['すりごま', 'Ground black sesame', '170', 'g']
+    ],
+    note: null
+  },
+  steps: [
+    { jp: '黒ごまクリームを詰める：揚げたパンに黒ごまクリームを80g詰める。',
+      en: 'Cream: Fill the fried bread with 80g of black sesame cream.',
+      point: null },
+    { jp: 'あんこをのせる：クリームの上に、あんこ40gを少し平らに伸ばしてのせる。',
+      en: 'Anko: Spread 40g of sweet red bean paste slightly flat on top of the cream.',
+      point: { jp: 'あんこでクリームを全部覆わない。ごまクリームが少し見えるようにする。', en: 'Do not cover all the cream with anko. Let some of the sesame cream show.' } },
+    { jp: '団子をのせる：解凍したみたらし団子をのせる。',
+      en: 'Dango: Place the thawed mitarashi dango on top.',
+      point: null },
+    { jp: '黒蜜をかける：黒蜜をかける。',
+      en: 'Syrup: Drizzle with kuromitsu.',
+      point: null },
+    { jp: '金箔をかける：金箔スプレーを中央に振りかけて完成。',
+      en: 'Gold: Spray gold leaf over the center to finish.',
+      point: null }
+  ]
+},
+
 /* ---------------------------------------------------------------- エクラドフェ アブラカタブラ */
 {
   id: 'eclat-abracadabra', code: null, ver: null, issued: null,
