@@ -2360,3 +2360,15 @@ var RECIPES = [
 }
 
 ];
+
+/* ============================================================================
+   インスタ投稿の店舗別テンプレート
+   「{{POST}}」の位置に、各レシピの insta（投稿文）が自動で入る。
+   ========================================================================== */
+var RECIPE_IG_TEMPLATES = {
+  ginza: "世界で話題の日本スイーツ✨\n今日のおすすめ\nJapanese sweets worldwide✨\nToday’s pick\n\n{{POST}}\n\n🕐 11:00〜19:00（無休）\n🌍 English menu available\n#GinzaStreetFood #TokyoStreetFood #JapaneseSweets #FriedSandwich #銀座食べ歩き",
+  harajuku: "原宿で人気の映えグルメ✨\n今日のおすすめ\nTrendy food in Harajuku✨\nToday’s pick\n\n{{POST}}\n\n🕐 10:00〜19:00（無休）\n🌍 English menu available\n#HarajukuStreetFood #TokyoStreetFood #JapaneseSweets #FriedSandwich #原宿食べ歩き",
+  asakusa: "浅草の食べ歩きで大人気✨\n今日のおすすめ\nPopular street food in Asakusa✨\nToday’s pick\n\n{{POST}}\n\n🕐 10:00〜19:00（無休）\n🌍 English menu available\n#AsakusaStreetFood #TokyoStreetFood #JapaneseSweets #FriedSandwich #浅草食べ歩き",
+  narita: "成田山参道で食べ歩き✨\n今日のおすすめ\nPopular street food on Naritasan Omotesando✨\nToday’s pick\n\n{{POST}}\n\n🕐 9:00〜18:00（無休）\n🌍 English menu available\n#NaritasanStreetFood #NaritaStreetFood #JapaneseSweets #FriedSandwich #成田山食べ歩き",
+  niseko: "ニセコで揚げたてを✨\n今日のおすすめ\nFreshly fried in Niseko✨\nToday’s pick\n\n{{POST}}\n\n🕐 9:00〜20:00\n🌍 English menu available\n#NisekoStreetFood #HokkaidoStreetFood #JapaneseSweets #FriedSandwich #ニセコグルメ"
+};

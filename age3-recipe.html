@@ -1188,6 +1188,14 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
     return { date: r.instaDate, scope: r.instaScope || '全店' };
   }
 
+  /* 店舗別インスタ定型文に投稿文を差し込む */
+  var IG_TPL = (typeof RECIPE_IG_TEMPLATES !== "undefined") ? RECIPE_IG_TEMPLATES : {};
+  var IG_STORE = (CUR_STORE && IG_TPL[CUR_STORE]) ? CUR_STORE : "";
+  function igFull(r, store){
+    if(!r.insta || !store || !IG_TPL[store]) return "";
+    return IG_TPL[store].replace("{{POST}}", r.insta);
+  }
+
   function tags(r){
     var h = "";
     if(r.status)          h += '<span class="tag st-'+esc(r.status.tone)+'">'+esc(r.status.label)+'</span>';
@@ -1355,9 +1363,13 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
 
     var ig = r.insta ? '<div class="sec"><div class="sech"><span class="jp">インスタ投稿文</span><span class="en">INSTAGRAM</span></div>' +
         (igInfo(r) ? '<div class="igday igdayd"><span class="l">📷 インスタ投稿日（'+esc(igInfo(r).scope)+'）</span><span class="d">'+esc(igInfo(r).date)+'</span></div>' : '') +
-        '<div class="igpost">'+esc(r.insta)+'</div>' +
-        '<button class="btn igcopy" id="igcopy">投稿文をコピー</button>' +
-        '<p class="cap">商品データベースの「投稿文」と同じ内容です。</p></div>' : '';
+        '<div class="igpost">'+esc(igFull(r, IG_STORE) || r.insta)+'</div>' +
+        (IG_STORE ? '<button class="btn igcopy" data-igs="'+IG_STORE+'">投稿文をコピー（'+esc(STORE_LABEL[IG_STORE])+'店用・全文）</button>'
+          : (CUR_STORE === "ALL"
+              ? Object.keys(IG_TPL).map(function(k){ return '<button class="btn igcopy" data-igs="'+k+'">'+esc(STORE_LABEL[k])+'店用をコピー</button>'; }).join(' ') +
+                '<button class="btn igcopy" data-igs="">本文だけコピー</button>'
+              : '<button class="btn igcopy" data-igs="">投稿文をコピー</button>')) +
+        '<p class="cap">店舗の定型文（営業時間・ハッシュタグ）に、この商品の紹介文を入れた全文がコピーされます。</p></div>' : '';
 
     var acts = '<div class="acts">' +
           '<button class="btn pri" id="cook">作りながら見る</button>' +
@@ -1411,7 +1423,9 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
     };
     detailEl.querySelector("#cook").onclick = function(){ openCook(r); };
     (function(){ var pb = detailEl.querySelector("#printcard"); if(pb) pb.onclick = function(){ A3print([r]); }; })();
-    (function(){ var ib = detailEl.querySelector("#igcopy"); if(ib) ib.onclick = function(){ copyText(r.insta, "インスタ投稿文をコピーしました"); }; })();
+    [].forEach.call(detailEl.querySelectorAll(".igcopy"), function(ib){
+      ib.onclick = function(){ var k = ib.getAttribute("data-igs"); copyText(igFull(r, k) || r.insta, "インスタ投稿文をコピーしました"); };
+    });
     detailEl.addEventListener("click", function(e){
       var z = e.target.closest("[data-zoom]"); if(z){ openViewer(z.dataset.zoom); return; }
       if(e.target.closest("#tonotice")){ location.hash = "#/notice"; return; }
