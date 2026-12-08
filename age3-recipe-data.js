@@ -105,11 +105,13 @@ var RECIPE_QUESTIONS = [];
 
 var RECIPES = [
 
-/* 運用ルール：新しく追加した商品は top: true を付け、必ずこの位置（RECIPES の先頭）に入れる。→ 全店舗の一覧で左上に出る。 */
+/* 運用ルール：新しく追加した商品は top: true を付け、必ずこの位置（RECIPES の先頭）に入れる。→ 全店舗の一覧で左上に出る。
+   新しく追加した商品には、docs/insta-post-rules.md の決まりでインスタ投稿文（insta）も作って入れる。 */
 
 /* ---------------------------------------------------------------- 黄金の黒ごま団子（成田山店限定） */
 {
   id: 'kuro-goma-dango', code: null, ver: null, issued: null,
+  insta: "【成田山店限定｜黄金の黒ごま団子｜Golden Black Sesame Dango】\n黒ごまクリームにあんこ、みたらし団子と黒蜜を重ね、金箔で仕上げた和のご褒美揚げサンド🍡✨\nSesame cream, anko & mitarashi dango🍡",
   instaDate: 'オープン日', instaScope: '成田山店',
   name: '黄金の黒ごま団子', en: 'Golden Black Sesame Dango',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
