@@ -116,6 +116,7 @@ var RECIPES = [
   name: '黄金の黒ごま団子', en: 'Golden Black Sesame Dango',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
   stores: ['narita'],
+  video: 'rymZDc7f6gU',
   top: true,
   yield: '1個分', kind: 'sweets',
   ing: [
