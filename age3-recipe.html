@@ -770,7 +770,7 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
   /* 決まった商品だけを出す店舗（ここに書いた商品だけを表示。新商品・限定品は自動では出ない） */
   var REG36 = []; for(var ri=1; ri<=36; ri++){ REG36.push(ri===8 ? "as-08-hokkaido" : "as-" + ("0"+ri).slice(-2)); }
   var STORE_ONLY = {
-    narita: ['kuro-goma-dango'].concat(REG36),  /* 成田山店：限定の黒ごま団子＋レギュラー36品 */
+    narita: ['kuro-goma-dango','mixberry-opera','yangnyeom-chicken'].concat(REG36),  /* 成田山店：黒ごま団子・ミックスベリーオペラ・ヤンニョムチキン＋レギュラー36品 */
     niseko: ["as-01","as-02","as-03","as-11","as-18","as-19","as-24","as-32","as-33","as-34"]  /* ニセコ店：10品だけ */
   };
   if(VIEW_STORE && STORE_ONLY[VIEW_STORE]){
