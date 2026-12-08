@@ -148,7 +148,9 @@ var RECIPES = [
     { jp: '金箔をかける：金箔スプレーを中央に振りかけて完成。',
       en: 'Gold: Spray gold leaf over the center to finish.',
       point: null }
-  ]
+    ],
+  finish: { jp: '団子が串を上にして中央にのっている／黒ごまクリームが少し見えている／黒蜜がかかりツヤがあり、パンの外に垂れていない／金箔が中央にかかっている',
+            en: 'Dango placed in the center with the skewer at the top / some black sesame cream visible / kuromitsu glossy and not dripping off the bread / gold leaf on the center' }
 },
 
 /* ---------------------------------------------------------------- エクラドフェ アブラカタブラ */
