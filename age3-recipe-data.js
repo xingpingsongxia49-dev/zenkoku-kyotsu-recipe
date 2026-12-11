@@ -119,10 +119,10 @@ var RECIPES = [
   yield: '1個分', kind: 'savory',
   ing: [
     ['揚げパン', 'Fried bread', '1/2', '個'],
-    ['ステーキソース', 'Steak sauce', null, null],
+    ['ステーキソース', 'Steak sauce', '25', 'g'],
     ['ガーリックライス', 'Garlic rice', '90', 'g'],
     ['肉', 'Beef', '100', 'g'],
-    ['ブラックペッパー', 'Black pepper', null, null],
+    ['ブラックペッパー', 'Black pepper', '1', 'g'],
     ['ウニ', 'Sea urchin (uni)', '20', 'g'],
     ['トリュフ（スライス）', 'Truffle (sliced)', '1/2', '個'],
     ['トリュフオイル', 'Truffle oil', '10', 'g']
@@ -140,8 +140,8 @@ var RECIPES = [
     { jp: '肉をのせる：カットした肉6枚を、断面が上に来るように裏返し、少し扇状になるようにのせる。',
       en: 'Beef: Turn the 6 slices over so the cut side faces up, and place them in a slight fan shape.',
       point: null },
-    { jp: '黒胡椒・ソース：ブラックペッパーを振り、その上にステーキソースをかける。',
-      en: 'Pepper & sauce: Sprinkle black pepper, then drizzle steak sauce on top.',
+    { jp: '黒胡椒・ソース：ブラックペッパー1gを振り、その上にステーキソースをかける。',
+      en: 'Pepper & sauce: Sprinkle 1g of black pepper, then drizzle steak sauce on top.',
       point: null },
     { jp: 'ウニをのせる：ウニ20gをのせる。',
       en: 'Uni: Place 20g of sea urchin on top.',
