@@ -30,7 +30,7 @@
    ========================================================================== */
 
 var RECIPE_META = {
-  assetVersion: '20261207a',
+  assetVersion: '20261211a',
   brand: 'Age.3',
   title: 'Age.3 レシピ',
   sub: '揚げサンド スタンダードレシピ',
@@ -107,6 +107,50 @@ var RECIPES = [
 
 /* 運用ルール：新しく追加した商品は top: true を付け、必ずこの位置（RECIPES の先頭）に入れる。→ 全店舗の一覧で左上に出る。
    新しく追加した商品には、docs/insta-post-rules.md の決まりでインスタ投稿文（insta）も作って入れる。 */
+
+/* ---------------------------------------------------------------- プレミアムステーキ（ニセコ店限定） */
+{
+  id: 'niseko-premium-steak', code: null, ver: null, issued: null,
+  insta: "【ニセコ店限定｜プレミアムステーキ｜Premium Steak】\nガーリックライスに揚げた牛肉、ウニとトリュフを重ねた贅沢な惣菜系揚げサンド🥩✨\nBeef, uni & truffle on garlic rice✨",
+  name: 'プレミアムステーキ', en: 'Premium Steak',
+  serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
+  stores: ['niseko'],
+  top: true,
+  yield: '1個分', kind: 'savory',
+  ing: [
+    ['揚げパン', 'Fried bread', '1/2', '個'],
+    ['ステーキソース', 'Steak sauce', null, null],
+    ['ガーリックライス', 'Garlic rice', '90', 'g'],
+    ['肉', 'Beef', '100', 'g'],
+    ['ブラックペッパー', 'Black pepper', null, null],
+    ['ウニ', 'Sea urchin (uni)', '20', 'g'],
+    ['トリュフ（スライス）', 'Truffle (sliced)', '1/2', '個'],
+    ['トリュフオイル', 'Truffle oil', '10', 'g']
+  ],
+  steps: [
+    { jp: '肉を揚げる：肉100gを200℃の油で40秒揚げ、6枚にカットする。',
+      en: 'Beef: Deep-fry 100g of beef in 200°C oil for 40 seconds, then cut into 6 slices.',
+      point: null },
+    { jp: 'ソースを入れる：揚げたパンの中にステーキソースを入れる。',
+      en: 'Sauce: Put steak sauce inside the fried bread.',
+      point: null },
+    { jp: 'ライスを詰める：ガーリックライス90gを詰める。',
+      en: 'Rice: Fill with 90g of garlic rice.',
+      point: null },
+    { jp: '肉をのせる：カットした肉6枚を、断面が上に来るように裏返し、少し扇状になるようにのせる。',
+      en: 'Beef: Turn the 6 slices over so the cut side faces up, and place them in a slight fan shape.',
+      point: null },
+    { jp: '黒胡椒・ソース：ブラックペッパーを振り、その上にステーキソースをかける。',
+      en: 'Pepper & sauce: Sprinkle black pepper, then drizzle steak sauce on top.',
+      point: null },
+    { jp: 'ウニをのせる：ウニ20gをのせる。',
+      en: 'Uni: Place 20g of sea urchin on top.',
+      point: null },
+    { jp: 'トリュフ：スライスしたトリュフ（1/2個）をのせ、トリュフオイル10gをかけて完成。',
+      en: 'Truffle: Top with sliced truffle (1/2 piece) and drizzle 10g of truffle oil to finish.',
+      point: null }
+  ]
+},
 
 /* ---------------------------------------------------------------- 黄金の黒ごま団子（成田山店限定） */
 {
