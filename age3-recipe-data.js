@@ -123,8 +123,8 @@ var RECIPES = [
     ['チョコソース または ストロベリーソース', 'Chocolate sauce or strawberry sauce', '20', 'g']
   ],
   steps: [
-    { jp: 'ソース・いちご：揚げたパンの内側にソースをかけ、いちご1カット（半分にカットしたもの）を入れる。',
-      en: 'Base: Drizzle sauce inside the fried bread and put in 1 strawberry cut (a half).',
+    { jp: 'ソース・いちご：揚げたパンの内側にソースをかけ、いちご1カットを入れる。',
+      en: 'Base: Drizzle sauce inside the fried bread and put in 1 strawberry cut.',
       point: null },
     { jp: 'クリームを詰める：ホイップクリーム80gを詰める。',
       en: 'Cream: Fill with 80g of whipped cream.',
