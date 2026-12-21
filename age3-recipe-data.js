@@ -112,6 +112,7 @@ var RECIPES = [
 {
   id: 'strawberry-mountain', code: null, ver: null, issued: null,
   instaDate: '1/10（日）',
+  video: 'GfbjnvDA6i0',
   insta: "【ストロベリーマウンテン｜Strawberry Mountain】\nいちごを山のように重ね、ホイップとチョコまたはいちごソースで仕上げたご褒美揚げサンド🍓✨\nA mountain of strawberries & whipped cream🍓",
   name: 'ストロベリーマウンテン', en: 'Strawberry Mountain',
   serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
