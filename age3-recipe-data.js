@@ -30,7 +30,7 @@
    ========================================================================== */
 
 var RECIPE_META = {
-  assetVersion: '20261211b',
+  assetVersion: '20261221a',
   brand: 'Age.3',
   title: 'Age.3 レシピ',
   sub: '揚げサンド スタンダードレシピ',
@@ -107,6 +107,39 @@ var RECIPES = [
 
 /* 運用ルール：新しく追加した商品は top: true を付け、必ずこの位置（RECIPES の先頭）に入れる。→ 全店舗の一覧で左上に出る。
    新しく追加した商品には、docs/insta-post-rules.md の決まりでインスタ投稿文（insta）も作って入れる。 */
+
+/* ---------------------------------------------------------------- ストロベリーマウンテン（ニセコ以外の全店） */
+{
+  id: 'strawberry-mountain', code: null, ver: null, issued: null,
+  insta: "【ストロベリーマウンテン｜Strawberry Mountain】\nいちごを山のように重ね、ホイップとチョコまたはいちごソースで仕上げたご褒美揚げサンド🍓✨\nA mountain of strawberries & whipped cream🍓",
+  name: 'ストロベリーマウンテン', en: 'Strawberry Mountain',
+  serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
+  top: true,
+  yield: '1個分', kind: 'sweets',
+  ing: [
+    ['揚げパン', 'Fried bread', '1/2', '個'],
+    ['いちご', 'Strawberries', '12', 'カット'],
+    ['ホイップクリーム', 'Whipped cream', '80', 'g'],
+    ['チョコソース または ストロベリーソース', 'Chocolate sauce or strawberry sauce', '20', 'g']
+  ],
+  steps: [
+    { jp: 'ソース・いちご：揚げたパンの内側にソースをかけ、いちご1カット（半分にカットしたもの）を入れる。',
+      en: 'Base: Drizzle sauce inside the fried bread and put in 1 strawberry cut (a half).',
+      point: null },
+    { jp: 'クリームを詰める：ホイップクリーム80gを詰める。',
+      en: 'Cream: Fill with 80g of whipped cream.',
+      point: null },
+    { jp: '外側のいちご：いちご8カットを、断面を下にして赤い部分が見えるように、外側から周りに並べる。',
+      en: 'Outer: Place 8 strawberry cuts around the edge, cut side down so the red side shows.',
+      point: null },
+    { jp: '中央のいちご：中央の空いたスペースに、いちご3カットを断面を上にして、縦にまっすぐきれいに並べる。',
+      en: 'Center: In the open space in the middle, line up 3 strawberry cuts straight in a vertical row, cut side up.',
+      point: null },
+    { jp: 'ソースをかける：上からソースをかけて完成。',
+      en: 'Sauce: Drizzle sauce over the top to finish.',
+      point: null }
+  ]
+},
 
 /* ---------------------------------------------------------------- プレミアムステーキ（ニセコ店限定） */
 {
