@@ -780,6 +780,13 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
   }else if(VIEW_STORE){
     RECIPES = RECIPES.filter(function(r){ return !r.stores || !r.stores.length || r.stores.indexOf(VIEW_STORE) >= 0; });
   }
+  /* 銀座は全店舗のレシピを見られるが、成田山・ニセコの限定品だけは出さない */
+  if(CUR_STORE === "ginza"){
+    var HIDE_LTD = ["narita","niseko"];
+    RECIPES = RECIPES.filter(function(r){
+      return !(r.stores && r.stores.length && r.stores.every(function(s){ return HIDE_LTD.indexOf(s) >= 0; }));
+    });
+  }
   (function(){
     var ht = document.getElementById("hometitle");
     if(!ht) return;
