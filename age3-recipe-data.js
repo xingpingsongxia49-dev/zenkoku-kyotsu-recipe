@@ -62,7 +62,7 @@ var RECIPE_NOTICE = {
   source: 'Age.3 商品データベースの発売日・終了日より',
   author: '本部',
   audience: '全店舗',
-  asOf: '2026年11月30日',
+  asOf: '2026年12月22日',
   draft: '発売日・終了日は商品データベースの内容です。変更が出た場合は、データベースとこのお知らせを更新します。',
   change: '毎月25日ごろに翌月分を更新します。過ぎた月の内容は自動で表示されなくなります。',
   sections: [
@@ -79,8 +79,14 @@ var RECIPE_NOTICE = {
       title: '12月の新商品', scope: null,
       items: [
         { name: 'エクラドフェ アブラカタブラ', state: '揚げサンド', detail: '12月1日〜12月31日', recipe: 'eclat-abracadabra' },
-        { name: 'ミックスベリーオペラ',       state: '揚げサンド', detail: '12月1日〜1月31日',  recipe: 'mixberry-opera' },
-        { name: 'ヤンニョムチキン',           state: '継続',       detail: '1月31日まで',        recipe: 'yangnyeom-chicken' }
+        { name: 'ミックスベリーオペラ',       state: '揚げサンド', detail: '12月1日〜1月31日',  recipe: 'mixberry-opera' }
+      ]
+    },
+    {
+      month: '2026-12', when: '12月末で終了', tone: 'end',
+      title: '揚げサンド', scope: null,
+      items: [
+        { name: 'ヤンニョムチキン', state: '終了', detail: '12月31日まで', recipe: 'yangnyeom-chicken' }
       ]
     },
     {
@@ -319,7 +325,7 @@ var RECIPES = [
   name: 'ヤンニョムチキン', en: 'Yangnyeom Chicken',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   top: true,
-  status: { tone: 'start', label: '11月〜', detail: '11月発売' },
+  status: { tone: 'end', label: '12月末で終了', detail: '12月いっぱいで販売終了' },
   video: 'fJKExb-Yz78',
   yield: '1個分', kind: 'savory',
   ing: [
