@@ -90,6 +90,13 @@ var RECIPE_NOTICE = {
       ]
     },
     {
+      month: '2027-01', when: '1月〜 発売', tone: 'start',
+      title: '1月の新商品', scope: 'ニセコ店以外',
+      items: [
+        { name: 'ストロベリーマウンテン', state: '揚げサンド', detail: '1月10日〜', recipe: 'strawberry-mountain' }
+      ]
+    },
+    {
       month: '2027-02', when: '2月〜 発売', tone: 'start',
       title: '2月の新商品', scope: null,
       items: [
@@ -118,6 +125,7 @@ var RECIPES = [
 {
   id: 'strawberry-mountain', code: null, ver: null, issued: null,
   instaDate: '1/10（日）',
+  status: { tone: 'start', label: '1/10〜', detail: '1月10日発売' },
   video: 'GfbjnvDA6i0',
   insta: "【ストロベリーマウンテン｜Strawberry Mountain】\n山盛りのいちご、山盛りの幸せ。いちごとホイップをたっぷり重ねたご褒美揚げサンド🍓✨\nA mountain of strawberries. A mountain of happiness.🤍",
   name: 'ストロベリーマウンテン', en: 'Strawberry Mountain',
