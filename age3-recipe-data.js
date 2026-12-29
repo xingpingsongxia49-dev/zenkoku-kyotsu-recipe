@@ -30,7 +30,7 @@
    ========================================================================== */
 
 var RECIPE_META = {
-  assetVersion: '20261229b',
+  assetVersion: '20261229c',
   brand: 'Age.3',
   title: 'Age.3 レシピ',
   sub: '揚げサンド スタンダードレシピ',
@@ -1364,6 +1364,42 @@ var RECIPES = [
       point: null },
     { jp: 'ソースをかける：最後にみかんソースをかけて完成。',
       en: 'Sauce: Finally, drizzle with mandarin orange sauce to finish.',
+      point: null }
+  ]
+},
+
+/* ---------------------------------------------------------------- パッガパオ（バンコク限定・本部のみ表示） */
+{
+  id: 'pad-kra-pao', code: null, ver: null, issued: null,
+  insta: "【バンコク限定｜パッガパオ｜Pad Kra Pao】\nガパオソースをからめた鶏豚パティに、半熟卵と赤唐辛子を添えたタイの味の揚げサンド🌶️🍳\nPad Kra Pao patty & soft-boiled egg🌶️",
+  name: 'パッガパオ', en: 'Pad Kra Pao',
+  serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
+  stores: ['bangkok'],
+  hqOnly: true,
+  yield: '1個分', kind: 'savory',
+  ing: [
+    ['揚げパン', 'Fried bread', '1/2', '個'],
+    ['レタス（1枚）', 'Lettuce (1 pc.)', '20', 'g'],
+    ['パティ（鶏・豚の合挽き）', 'Patty (chicken and pork blend)', '1', '個'],
+    ['半熟卵', 'Soft-boiled egg', '1', '個'],
+    ['ガパオソース', 'Pad Kra Pao sauce', '30', 'g'],
+    ['赤唐辛子スライス（2枚）', 'Sliced red Jinda chilies (2 pc.)', '1', 'g']
+  ],
+  steps: [
+    { jp: 'レタス：レタスをきれいに敷く。',
+      en: 'Lettuce: Arrange the lettuce neatly.',
+      point: null },
+    { jp: 'パティ：パティを半分にカットし、両方の断面にガパオソースを均一に塗る。断面を下にして、2つをパンの中にきれいに入れる。',
+      en: 'Patty: Cut the hamburger patty in half. Spread Pad Kra Pao Sauce evenly over both cut surfaces, then place the two halves neatly inside the bread, with the cut sides facing down.',
+      point: null },
+    { jp: 'ソース：パティの上からガパオソースを均一にかける。',
+      en: 'Sauce: Drizzle Pad Kra Pao Sauce evenly over the top of the hamburger patty.',
+      point: null },
+    { jp: '卵・唐辛子：パティの横に半熟卵をのせ、赤唐辛子スライスを飾る。',
+      en: 'Egg & chili: Place the soft-boiled egg beside the hamburger patty, then garnish with sliced red Jinda chilies.',
+      point: null },
+    { jp: '提供：Age.3の紙袋に入れ、全体の見た目を確認してすぐに提供する。',
+      en: 'Serve: Place the bread in an Age.3 paper bag. Check the overall presentation and serve immediately.',
       point: null }
   ]
 },
