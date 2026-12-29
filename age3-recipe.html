@@ -1218,7 +1218,7 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
     return h;
   }
 
-  var STORE_LABEL = { ginza:'銀座', asakusa:'浅草', harajuku:'原宿', kama:'嘉麻', hida:'飛騨高山', vietnam:'ベトナム', narita:'成田山', niseko:'ニセコ' };
+  var STORE_LABEL = { ginza:'銀座', asakusa:'浅草', harajuku:'原宿', kama:'嘉麻', hida:'飛騨高山', vietnam:'ベトナム', narita:'成田山', niseko:'ニセコ', philippines:'フィリピン', australia:'オーストラリア' };
   function storeBadgeText(r){
     if(!r.stores || !r.stores.length) return "";
     return r.stores.map(function(s){ return STORE_LABEL[s] || s; }).join("・") + "限定";
@@ -1231,7 +1231,8 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
       return f.test(r) && (!q || r._hay.indexOf(q) >= 0);
     });
     /* 並び順：最上段固定（top: true）→ 店舗限定 → その他（同じ区分の中はデータの順を維持） */
-    function rank(r){ return r.top ? 0 : ((r.stores && r.stores.length) ? 1 : 2); }
+    /* hqOnly（海外限定など）は店舗限定の枠に入れず、データの順（ホイップの直前）に出す */
+    function rank(r){ return r.top ? 0 : ((r.stores && r.stores.length && !r.hqOnly) ? 1 : 2); }
     list = list.map(function(r, i){ return { r:r, i:i }; })
       .sort(function(a, b){
         return (rank(a.r) - rank(b.r)) || (a.i - b.i);
