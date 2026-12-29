@@ -1368,11 +1368,11 @@ var RECIPES = [
   ]
 },
 
-/* ---------------------------------------------------------------- パッガパオ（バンコク限定・本部のみ表示） */
+/* ---------------------------------------------------------------- ガパオ（バンコク限定・本部のみ表示） */
 {
   id: 'pad-kra-pao', code: null, ver: null, issued: null,
-  insta: "【バンコク限定｜パッガパオ｜Pad Kra Pao】\nガパオソースをからめた鶏豚パティに、半熟卵と赤唐辛子を添えたタイの味の揚げサンド🌶️🍳\nPad Kra Pao patty & soft-boiled egg🌶️",
-  name: 'パッガパオ', en: 'Pad Kra Pao',
+  insta: "【バンコク限定｜ガパオ｜Pad Kra Pao】\nガパオソースをからめた鶏豚パティに、半熟卵と赤唐辛子を添えたタイの味の揚げサンド🌶️🍳\nPad Kra Pao patty & soft-boiled egg🌶️",
+  name: 'ガパオ', en: 'Pad Kra Pao',
   serve: 'Savory 提供 / SERVE', category: '揚げサンド', limited: false,
   stores: ['bangkok'],
   hqOnly: true,
