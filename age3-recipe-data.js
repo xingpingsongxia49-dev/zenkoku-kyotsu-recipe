@@ -30,7 +30,7 @@
    ========================================================================== */
 
 var RECIPE_META = {
-  assetVersion: '20261221b',
+  assetVersion: '20261229a',
   brand: 'Age.3',
   title: 'Age.3 レシピ',
   sub: '揚げサンド スタンダードレシピ',
@@ -120,6 +120,71 @@ var RECIPES = [
 
 /* 運用ルール：新しく追加した商品は top: true を付け、必ずこの位置（RECIPES の先頭）に入れる。→ 全店舗の一覧で左上に出る。
    新しく追加した商品には、docs/insta-post-rules.md の決まりでインスタ投稿文（insta）も作って入れる。 */
+
+/* ---------------------------------------------------------------- ハッピーイエローパイン（本部のみ） */
+{
+  id: 'happy-yellow-pine', code: null, ver: null, issued: null,
+  insta: "【ハッピーイエローパイン｜Happy Yellow Pine】\nホイップとカットパインを重ね、マンゴーソースで仕上げた明るい黄色の揚げサンド🍍✨\nPineapple, cream & mango sauce🍍",
+  name: 'ハッピーイエローパイン', en: 'Happy Yellow Pine',
+  serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
+  hqOnly: true,
+  top: true,
+  yield: '1個分', kind: 'sweets',
+  ing: [
+    ['揚げパン', 'Fried bread', '1/2', '個'],
+    ['マンゴーソース', 'Mango sauce', null, null],
+    ['パイナップル', 'Pineapple', null, null],
+    ['オリジナルホイップ', 'House-made whipped cream', null, null]
+  ],
+  steps: [
+    { jp: 'ソース・パイン：パンの内側にマンゴーソースをかけ、パイナップルを1切れ入れる。',
+      en: 'Base: Drizzle mango sauce on the cut side of the bread and place one slice of pineapple inside.',
+      point: null },
+    { jp: 'クリームを詰める：オリジナルホイップを詰める。',
+      en: 'Cream: Fill with the house-made whipped cream.',
+      point: null },
+    { jp: 'パインを並べる：約1cm幅にカットしたパインを、写真のようにサンドの中心に3つ並べる。',
+      en: 'Pineapple: Arrange three 1-cm-wide pineapple pieces in the center of the sandwich as shown in the photo.',
+      point: null },
+    { jp: 'ソースをかける：最後にマンゴーソースをかけて完成。',
+      en: 'Sauce: Finish with a drizzle of mango sauce.',
+      point: null }
+  ]
+},
+
+/* ---------------------------------------------------------------- ラミントン（本部のみ） */
+{
+  id: 'lamington', code: null, ver: null, issued: null,
+  insta: "【ラミントン｜Lamington】\nヌテラとココナッツをまとわせ、いちごとみかんソースを重ねた揚げサンド🍓🥥\nNutella, coconut & strawberries✨",
+  name: 'ラミントン', en: 'Lamington',
+  serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
+  hqOnly: true,
+  top: true,
+  yield: '1個分', kind: 'sweets',
+  ing: [
+    ['揚げパン', 'Fried bread', '1/2', '個'],
+    ['ラズベリーソース', 'Raspberry sauce', null, null],
+    ['ホイップ', 'Whipped cream', null, null],
+    ['ヌテラ', 'Nutella', null, null],
+    ['ココナッツパウダー', 'Coconut powder', null, null],
+    ['いちご（スライス）', 'Strawberries (sliced)', '3', '個'],
+    ['みかんソース', 'Mandarin orange sauce', null, null]
+  ],
+  steps: [
+    { jp: 'ソース：切ったパンの内側にラズベリーソースをかける。',
+      en: 'Sauce: Spread raspberry sauce inside the sliced bread.',
+      point: null },
+    { jp: 'クリーム・ヌテラ：ホイップを詰め、パンの外側にヌテラを塗り、ココナッツパウダーをまぶす。',
+      en: 'Coat: Fill with whipped cream, spread Nutella on the outside of the bread, and sprinkle with coconut powder.',
+      point: null },
+    { jp: 'いちご：スライスしたいちごを3個のせ、上からココナッツパウダーをかける。',
+      en: 'Strawberries: Place three slices of strawberry on top and sprinkle more coconut powder.',
+      point: null },
+    { jp: 'ソースをかける：最後にみかんソースをかけて完成。',
+      en: 'Sauce: Finally, drizzle with mandarin orange sauce to finish.',
+      point: null }
+  ]
+},
 
 /* ---------------------------------------------------------------- ストロベリーマウンテン（ニセコ以外の全店） */
 {
