@@ -147,11 +147,11 @@ table.admintbl input[type=checkbox]{width:18px;height:18px;cursor:pointer}
 #q:focus{outline:none;border-color:var(--furuki);box-shadow:0 0 0 3px rgba(126,97,65,.18)}
 #q::placeholder{color:#A8A49C}
 #clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:20px;color:var(--hai);width:34px;height:34px;cursor:pointer;display:none;line-height:1}
-.chips{display:flex;flex-wrap:wrap;gap:5px;padding:10px 0 2px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:10px 0 2px}
 .chip{
-  flex:0 0 auto;padding:6px 10px;font-size:11px;border-radius:999px;
+  min-width:0;padding:7px 2px;font-size:min(10.5px,2.8vw);border-radius:999px;text-align:center;overflow:hidden;text-overflow:ellipsis;
   border:1px solid var(--line);background:#fff;color:var(--hai);cursor:pointer;
-  font-family:inherit;white-space:nowrap;letter-spacing:0;
+  font-family:inherit;white-space:nowrap;letter-spacing:-.03em;
 }
 .chip[aria-pressed="true"]{background:var(--sumi);color:var(--kinari);border-color:var(--sumi);font-weight:700}
 .count{font-size:12px;color:var(--hai);padding:8px 2px 0}
@@ -1180,8 +1180,11 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
     { id:"all",        label:"すべて",             test:function(){ return true; } },
     { id:"reg-sweets", label:"レギュラースイーツ",   test:function(r){ return group(r)==="regular-sweets"; } },
     { id:"reg-savory", label:"レギュラーセイボリー", test:function(r){ return group(r)==="regular-savory"; } },
-    { id:"season",     label:"シーズン",           test:function(r){ return group(r)==="season"; } }
+    { id:"season",     label:"シーズン",           test:function(r){ return group(r)==="season" && !isStoreLtd(r); } },
+    { id:"store-ltd",  label:"店舗限定",           test:function(r){ return isStoreLtd(r); } }
   ];
+  /* 店舗限定（stores 付き）の商品。シーズンのタブとは重ならないように分ける */
+  function isStoreLtd(r){ return !!(r.stores && r.stores.length); }
   var filter = "all", query = "";
 
   function haystack(r){
@@ -1242,7 +1245,7 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
       var ph = (r.photo === false)
         ? '<span class="ph noph"><span class="nophtx">写真<br>未登録</span></span>'
         : '<span class="ph"><img src="'+phUrl(esc(r.id),'hero')+'" alt="'+esc(r.name)+'" loading="lazy" onerror="A3noph(this)"></span>';
-      var isSeason = group(r) === "season";
+      var isSeason = group(r) === "season" && !isStoreLtd(r);
       var seasonBadge = isSeason ? '<span class="tile-season-badge">SEASON</span>' : '';
       var storeTxt = storeBadgeText(r);
       var storeBadge = storeTxt ? '<span class="tile-store-badge">'+esc(storeTxt)+'</span>' : '';
@@ -1275,6 +1278,8 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
     $("#count").textContent = list.length + "品" + (q || filter!=="all" ? "（全"+RECIPES.length+"品中）" : "");
   }
 
+  /* 該当する商品がないタブは出さない（店舗限定がない店舗では「店舗限定」タブを隠す） */
+  FILTERS = FILTERS.filter(function(f){ return f.id==="all" || RECIPES.some(f.test); });
   $("#chips").innerHTML = FILTERS.map(function(f){
     return '<button class="chip" data-f="'+f.id+'" aria-pressed="'+(f.id==="all")+'">'+esc(f.label)+'</button>';
   }).join("");
