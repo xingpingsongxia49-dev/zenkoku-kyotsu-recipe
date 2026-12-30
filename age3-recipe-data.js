@@ -30,7 +30,7 @@
    ========================================================================== */
 
 var RECIPE_META = {
-  assetVersion: '20261229c',
+  assetVersion: '20261230a',
   brand: 'Age.3',
   title: 'Age.3 レシピ',
   sub: '揚げサンド スタンダードレシピ',
@@ -1403,6 +1403,49 @@ var RECIPES = [
       en: 'Serve: Place the bread in an Age.3 paper bag. Check the overall presentation and serve immediately.',
       point: null }
   ]
+},
+
+/* ---------------------------------------------------------------- AS-TAL タイティー抹茶ブリュレ（タイ限定・本部のみ表示） */
+{
+  id: 'thaitea-matcha-brulee', code: 'AS-TAL', ver: '1.0', issued: '2026.07',
+  insta: "【タイ限定｜タイティー抹茶ブリュレ｜Thai Tea Matcha Brûlée】\n抹茶とタイティーの2色をバーナーで香ばしく仕上げた、カスタードホイップのブリュレ揚げサンド🍵✨\nMatcha & Thai tea brûlée🌸",
+  name: 'タイティー抹茶ブリュレ', en: 'Thai Tea Matcha Brûlée',
+  serve: 'Sweets 提供 / SERVE', category: '揚げサンド', limited: false,
+  stores: ['thailand'],
+  hqOnly: true,
+  video: 'fb3m40V5IWw',
+  yield: '1個分', kind: 'sweets',
+  ing: [
+    ['揚げパン（半分）', 'Fried bread (half)', '1/2', '個'],
+    ['タイティーカスタードホイップ', 'Thai tea custard whipped cream', '60', 'g'],
+    ['抹茶クリミビット', 'Matcha Kurimibit', '15', 'g'],
+    ['タイティークリミビット', 'Thai tea Kurimibit', '15', 'g'],
+    ['グラニュー糖（表面用）', 'Granulated sugar (for surface)', '5', 'g'],
+    ['抹茶パウダー（抹茶側のみ）', 'Matcha powder (matcha half only)', '0.5', 'g'],
+    ['食用花', 'Edible flower', '1', '輪']
+  ],
+  steps: [
+    { jp: '揚げたパンにタイティーカスタードホイップを詰める。',
+      en: 'Fill the fried bread with Thai tea custard whipped cream.',
+      point: null },
+    { jp: '縦半分の片側に抹茶クリミビット15gを塗る。',
+      en: 'Spread 15g matcha Kurimibit on one vertical half.',
+      point: { jp: 'きれいに半分になるよう中央の境界線を意識する。ムラなく覆う（薄い部分を作らない）。薄いと下のクリームに熱が伝わって溶け出す。', en: 'Keep a clean center line for a neat half. Cover evenly — no thin spots; thin areas let heat reach the cream below and melt it.' } },
+    { jp: 'もう片側にタイティークリミビット15gを塗り、2色に仕上げる。',
+      en: 'Spread 15g Thai tea Kurimibit on the other half to complete the two colors.',
+      point: { jp: '同じく境界線をまっすぐに、ムラなく覆う。', en: 'Again keep the center line straight and cover evenly.' } },
+    { jp: '表面にグラニュー糖をまぶす。',
+      en: 'Coat the surface with granulated sugar.',
+      point: null },
+    { jp: 'バーナーで全体をあぶり、焦げ目をつける。',
+      en: 'Torch the whole surface with a burner until golden.',
+      point: { jp: '全体がきつね色になるまで、バーナーであぶる。', en: 'Heat with a burner until golden all over.' } },
+    { jp: '抹茶側の半分にだけ抹茶パウダーをかけ、食用花を中央に乗せて完成。',
+      en: 'Dust matcha powder only on the matcha half, then place an edible flower in the center to finish.',
+      point: { jp: '抹茶側だけにかけ、タイティー側に混ざらないように。2色が明確に分かれるように。', en: 'Dust only the matcha side, not crossing into the Thai tea side, so the two colors stay distinct.' } }
+  ],
+  finish: { jp: '表面がきつね色で、2色（抹茶／タイティー）がきれいに半分に分かれ、中央に花が乗っている',
+            en: 'Crisp golden surface split cleanly in two colors (matcha / Thai tea); flower centered' }
 },
 
 /* ---------------------------------------------------------------- AS-01 */
