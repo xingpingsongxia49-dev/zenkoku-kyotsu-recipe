@@ -962,21 +962,28 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
     doc.open();
     doc.write(
       '<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8">' +
+      '<base href="' + String(location.href).replace(/[#?].*$/,'').replace(/"/g,'&quot;') + '">' +
       '<meta name="viewport" content="width=device-width, initial-scale=1">' +
       '<title>Age.3 レシピ 印刷用</title>' +
       '<style>' + styleText + '\n@page{size:' + sz + ';margin:0}\nhtml,body{background:#fff;margin:0;padding:0}\n' +
       '#printroot{display:block}\n.printnote{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;' +
       'padding:12px 16px;font-size:13px;color:#6E6C67;border-bottom:1px solid #DCD6CB;' +
       'display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;background:#F5F2EC;z-index:9}\n' +
+      '.printgo{flex:0 0 auto;font-family:inherit;font-size:14px;font-weight:800;color:#fff;background:#1A1917;border:none;border-radius:3px;padding:10px 16px;cursor:pointer}\n' +
+      '.printbtns{display:flex;gap:8px;flex:0 0 auto}\n' +
       '.printclose{flex:0 0 auto;font-family:inherit;font-size:13px;font-weight:700;color:#1A1917;' +
       'background:#fff;border:1.5px solid #1A1917;border-radius:3px;padding:8px 14px;cursor:pointer}\n' +
       '@media print{.printnote{display:none}}</style>' +
       '</head><body>' +
-      '<div class="printnote"><span>読み込みが終わると、自動的に印刷（PDF保存）の画面が開きます。開かない場合は、この画面を長押しして共有メニューから印刷してください。</span>' +
-      '<button type="button" class="printclose" id="printclose">閉じる</button></div>' +
+      '<div class="printnote"><span>「印刷・PDF保存」を押すと、印刷（PDF保存）の画面が開きます。</span>' +
+      '<span class="printbtns"><button type="button" class="printgo" id="printgo">印刷・PDF保存</button>' +
+      '<button type="button" class="printclose" id="printclose">閉じる</button></span></div>' +
       '<div id="printroot">' + bodyHtml + '</div></body></html>'
     );
     doc.close();
+    /* スマホは「ボタンを押した直後」でないと印刷画面を開かせないため、印刷ボタンを置く */
+    var goBtn = doc.getElementById('printgo');
+    if(goBtn){ goBtn.addEventListener('click', function(){ try{ w.focus(); }catch(e){} try{ w.print(); }catch(e){} }); }
     var closeBtn = doc.getElementById('printclose');
     if(closeBtn){
       closeBtn.addEventListener('click', function(){
@@ -993,9 +1000,12 @@ footer{margin-top:26px;padding:16px 0 8px;border-top:1px solid var(--line);font-
     }
     return w;
   }
+  var IS_MOBILE = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
   function A3printAfterImages(w, root, fitFn){
     function go(){
       try{ fitFn(root); }catch(e){}
+      /* パソコンだけ自動で印刷画面を開く。スマホは上の「印刷・PDF保存」ボタンから */
+      if(IS_MOBILE) return;
       setTimeout(function(){
         try{ w.focus(); }catch(e){}
         try{ w.print(); }catch(e){}
